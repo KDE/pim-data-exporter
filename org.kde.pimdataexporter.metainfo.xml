@@ -11,8 +11,7 @@
   <name xml:lang="ar">مصدّر بيانات إدارة البيانات الشخصية</name>
   <name xml:lang="az">PİM verilənlərinin ixracatçısı</name>
   <name xml:lang="bg">Експортиране на лични данни</name>
-  <name xml:lang="ca">Exportador de les dades PIM</name>
-  <name xml:lang="ca-valencia">Exportador de les dades PIM</name>
+  <name xml:lang="ca">Exportador de dades PIM</name>
   <name xml:lang="cs">Exportér dat PIM</name>
   <name xml:lang="da">PIM-dataeksport</name>
   <name xml:lang="de">PIM-Daten-Export</name>
@@ -51,7 +50,6 @@
   <summary xml:lang="ar">حفظ كل بيانات تطبيقات إدارة البيانات الشخصية وتستعيدها في الأنظمة الأخرى</summary>
   <summary xml:lang="bg">Запазва всички данни от приложенията за лични данни и ги възстановява в други системи.</summary>
   <summary xml:lang="ca">Desa totes les dades de les aplicacions PIM i les restaura en altres sistemes</summary>
-  <summary xml:lang="ca-valencia">Guarda totes les dades de les aplicacions PIM i les restaura en altres sistemes</summary>
   <summary xml:lang="cs">Ukládá všechna data z aplikací PIM a obnovuje je na jiných systémech</summary>
   <summary xml:lang="es">Guarda todos los datos de las aplicaciones PIM y los restaura en otros sistemas</summary>
   <summary xml:lang="he">שמירת כל הנתונים מיישומי PIM ואחסונם במערכות אחרות</summary>
@@ -84,8 +82,7 @@
     <p xml:lang="ar">مصدّر بيانات إدارة البيانات الشخصية يصدر ويستورد إعدادات تطبيقات إدارة البيانات الشخصية</p>
     <p xml:lang="az">PİM verilənləri ixracatçısı PİM ayarlarını ixrac və idxal edir</p>
     <p xml:lang="bg">Програма за експортиране и импортиране на настройки на лични данни</p>
-    <p xml:lang="ca">L'Exportador de les dades PIM exporta i importa la configuració PIM</p>
-    <p xml:lang="ca-valencia">L'Exportador de les dades PIM exporta i importa la configuració PIM</p>
+    <p xml:lang="ca">L'Exportador de dades PIM exporta i importa la configuració PIM</p>
     <p xml:lang="cs">Exportér dat PIM exportuje a importuje nastavení PIM</p>
     <p xml:lang="da">Eksportør af PIM-data eksporterer og importerer PIM-indstillinger</p>
     <p xml:lang="de">Mit PIM-Daten-Export können Sie PIM-Einstellungen exportieren oder importieren.</p>
