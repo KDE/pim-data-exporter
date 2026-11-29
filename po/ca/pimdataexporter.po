@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: pim-data-exporter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-21 01:12+0000\n"
-"PO-Revision-Date: 2026-11-12 09:07+0100\n"
+"PO-Revision-Date: 2026-11-28 09:09+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -698,7 +698,7 @@ msgstr "No s'ha trobat el fitxer backup-structure.txt."
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure PimDataExporter"
-msgstr "Configuració de l'Exportador de les dades PIM"
+msgstr "Configuració de l'Exportador de dades PIM"
 
 #: gui/dialog/pimdataexporterconfiguredialog.cpp:40
 #, kde-format
@@ -921,7 +921,7 @@ msgstr "Importa"
 #: gui/pimdatacommandlineoption.cpp:40 gui/pimdatacommandlineoption.cpp:42
 #, kde-format
 msgid "PIM Data Exporter"
-msgstr "Exportador de les dades PIM"
+msgstr "Exportador de dades PIM"
 
 #: gui/pimdatacommandlineoption.cpp:44
 #, kde-format
@@ -1119,7 +1119,7 @@ msgstr "Hi ha una restauració en curs..."
 #: gui/trayicon/pimdatatrayicon.cpp:15
 #, kde-format
 msgid "Pim Data Exporter"
-msgstr "Exportador de les dades PIM"
+msgstr "Exportador de dades PIM"
 
 #: gui/widgets/pimdataexporterconfigurewidget.cpp:16
 #, kde-format
