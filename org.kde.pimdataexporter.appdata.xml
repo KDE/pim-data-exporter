@@ -11,7 +11,7 @@
   <name xml:lang="ar">مصدّر بيانات إدارة البيانات الشخصية</name>
   <name xml:lang="az">PİM verilənlərinin ixracatçısı</name>
   <name xml:lang="bg">Експортиране на лични данни</name>
-  <name xml:lang="ca">Exportador de les dades PIM</name>
+  <name xml:lang="ca">Exportador de dades PIM</name>
   <name xml:lang="ca-valencia">Exportador de les dades PIM</name>
   <name xml:lang="cs">Exportér dat PIM</name>
   <name xml:lang="da">PIM-dataeksport</name>
@@ -97,7 +97,7 @@
     <p xml:lang="ar">مصدّر بيانات إدارة البيانات الشخصية يصدر ويستورد إعدادات تطبيقات إدارة البيانات الشخصية</p>
     <p xml:lang="az">PİM verilənləri ixracatçısı PİM ayarlarını ixrac və idxal edir</p>
     <p xml:lang="bg">Програма за експортиране и импортиране на настройки на лични данни</p>
-    <p xml:lang="ca">L'Exportador de les dades PIM exporta i importa la configuració PIM</p>
+    <p xml:lang="ca">L'Exportador de dades PIM exporta i importa la configuració PIM</p>
     <p xml:lang="ca-valencia">L'Exportador de les dades PIM exporta i importa la configuració PIM</p>
     <p xml:lang="cs">Exportér dat PIM exportuje a importuje nastavení PIM</p>
     <p xml:lang="da">Eksportør af PIM-data eksporterer og importerer PIM-indstillinger</p>
