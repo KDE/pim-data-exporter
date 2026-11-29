@@ -1,16 +1,16 @@
 # Translation of pimdataexporter.po to Catalan
-# Copyright (C) 2012-2024 This_file_is_part_of_KDE
+# Copyright (C) 2012-2026 This_file_is_part_of_KDE
 # This file is distributed under the license LGPL version 2.1 or
 # version 3 or later versions approved by the membership of KDE e.V.
 #
-# SPDX-FileCopyrightText: 2012, 2014-2022, 2024 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2012, 2014-2022, 2024, 2026 Josep M. Ferrer <txemaq@gmail.com>
 # SPDX-FileCopyrightText: 2013-2017, 2019-2020, 2022 Antoni Bella Pérez <antonibella5@yahoo.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: pim-data-exporter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-11 00:52+0000\n"
-"PO-Revision-Date: 2024-07-30 11:18+0200\n"
+"PO-Revision-Date: 2026-11-28 09:09+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Accelerator-Marker: &\n"
-"X-Generator: Lokalize 24.05.2\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -687,7 +687,7 @@ msgstr "No s'ha trobat el fitxer backup-structure.txt."
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure PimDataExporter"
-msgstr "Configuració de l'Exportador de les dades PIM"
+msgstr "Configuració de l'Exportador de dades PIM"
 
 #: gui/dialog/pimdataexporterconfiguredialog.cpp:40
 #, kde-format
@@ -910,7 +910,7 @@ msgstr "Importa"
 #: gui/pimdatacommandlineoption.cpp:40 gui/pimdatacommandlineoption.cpp:42
 #, kde-format
 msgid "PIM Data Exporter"
-msgstr "Exportador de les dades PIM"
+msgstr "Exportador de dades PIM"
 
 #: gui/pimdatacommandlineoption.cpp:44
 #, kde-format
@@ -1108,7 +1108,7 @@ msgstr "Hi ha una restauració en curs..."
 #: gui/trayicon/pimdatatrayicon.cpp:15
 #, kde-format
 msgid "Pim Data Exporter"
-msgstr "Exportador de les dades PIM"
+msgstr "Exportador de dades PIM"
 
 #: gui/widgets/pimdataexporterconfigurewidget.cpp:16
 #, kde-format

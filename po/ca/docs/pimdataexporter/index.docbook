@@ -4,7 +4,7 @@
   <!-- Define an entity for your application if it is not part of KDE
        CVS -->
   <!ENTITY i18n-pimdataexporter "<application
->Exportador de les dades PIM</application
+>Exportador de dades PIM</application
 >">
   <!ENTITY % addindex "IGNORE">
   <!ENTITY % Catalan  "INCLUDE">
