@@ -67,6 +67,7 @@
   <summary xml:lang="sl">Shranjuje vse podatke programov upravljanja osebnih podatkov in jih obnavlja v drugih sistemih</summary>
   <summary xml:lang="tr">PIM uygulamalarından tüm veriyi kaydeder ve diğer sistemlerde geri yükler</summary>
   <summary xml:lang="uk">Зберігає усі дані з програм PIM і відновлює їх у інших системах</summary>
+  <summary xml:lang="zh-TW">儲存 PIM 應用程式裡的資料並在其他系統中回復它</summary>
   <developer id="org.kde">
     <name translate="no">KDE</name>
   </developer>
