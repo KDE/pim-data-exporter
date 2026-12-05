@@ -15,6 +15,7 @@ using namespace Qt::Literals::StringLiterals;
 #include <QDir>
 #include <QFileInfo>
 #include <QTemporaryFile>
+#include <kconfig_version.h>
 
 ResourceConverterBase::ResourceConverterBase() = default;
 
@@ -192,7 +193,11 @@ QString ResourceConverterBase::storeResources(KZip *archive, const QString &iden
         }
     }
     // Customize resource if necessary here.
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config->syncNow();
+#else
     config->sync();
+#endif
     bool fileAdded = archive->addLocalFile(tmp.fileName(), path + agentFileName);
     delete config;
     if (!fileAdded) {

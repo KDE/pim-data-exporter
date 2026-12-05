@@ -15,6 +15,7 @@ using namespace Qt::Literals::StringLiterals;
 #include <KArchiveEntry>
 #include <KLocalizedString>
 #include <KZip>
+#include <kconfig_version.h>
 
 #include <QDir>
 #include <QStandardPaths>
@@ -107,7 +108,11 @@ void ImportAlarmJobInterface::importkalarmConfig(const KArchiveFile *kalarmFile,
 
     convertCollectionListStrToAkonadiId(kalarmConfig, u"Collections"_s, u"FavoriteCollectionIds"_s, false);
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    kalarmConfig->syncNow();
+#else
     kalarmConfig->sync();
+#endif
 }
 
 void ImportAlarmJobInterface::restoreResources()

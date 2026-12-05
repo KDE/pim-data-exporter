@@ -9,6 +9,7 @@ using namespace Qt::Literals::StringLiterals;
 
 #include <KListWidgetSearchLine>
 #include <KLocalizedString>
+#include <kconfig_version.h>
 
 #include <KConfigGroup>
 #include <KSharedConfig>
@@ -131,7 +132,11 @@ void SynchronizeResourceDialog::writeConfig()
 {
     KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(mySynchronizeResourceDialogGroupName));
     KWindowConfig::saveWindowSize(windowHandle(), group);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 #include "moc_synchronizeresourcedialog.cpp"

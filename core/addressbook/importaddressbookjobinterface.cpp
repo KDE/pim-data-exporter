@@ -14,6 +14,7 @@ using namespace Qt::Literals::StringLiterals;
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KZip>
+#include <kconfig_version.h>
 
 #include <QDir>
 #include <QMap>
@@ -156,7 +157,11 @@ void ImportAddressbookJobInterface::importkaddressBookConfig(const KArchiveFile 
 
     importDataSubdirectory(u"/kaddressbook/viewertemplates/"_s);
     importDataSubdirectory(u"/kaddressbook/printing/"_s);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    kaddressBookConfig->syncNow();
+#else
     kaddressBookConfig->sync();
+#endif
 }
 
 void ImportAddressbookJobInterface::restoreResources()

@@ -21,6 +21,7 @@
 #include <KMessageBox>
 #include <KSharedConfig>
 #include <KZip>
+#include <kconfig_version.h>
 
 #include <QDir>
 #include <QMap>
@@ -613,7 +614,11 @@ void ImportMailJobInterface::restoreConfig()
                     }
                 }
             }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+            filtersConfig->syncNow();
+#else
             filtersConfig->sync();
+#endif
             importFilters(filterFileName);
             emitInfo(i18n("Filters restored."));
         }
@@ -972,7 +977,11 @@ void ImportMailJobInterface::importUnifiedMailBoxConfig(const KArchiveFile *arch
     KSharedConfig::Ptr archiveConfig = KSharedConfig::openConfig(archiveconfigurationrc);
 
     copyUnifiedMailBoxConfig(archiveConfig, archiveConfig);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    archiveConfig->syncNow();
+#else
     archiveConfig->sync();
+#endif
 }
 
 void ImportMailJobInterface::importMailArchiveConfig(const KArchiveFile *archiveconfiguration,
@@ -984,7 +993,11 @@ void ImportMailJobInterface::importMailArchiveConfig(const KArchiveFile *archive
     KSharedConfig::Ptr archiveConfig = KSharedConfig::openConfig(archiveconfigurationrc);
 
     copyArchiveMailAgentConfigGroup(archiveConfig, archiveConfig);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    archiveConfig->syncNow();
+#else
     archiveConfig->sync();
+#endif
 }
 
 void ImportMailJobInterface::importArchiveConfig(const KArchiveFile *archiveconfiguration,
@@ -997,7 +1010,11 @@ void ImportMailJobInterface::importArchiveConfig(const KArchiveFile *archiveconf
 
     // TODO fix FolderArchiveAccount
     copyArchiveMailAgentConfigGroup(archiveConfig, archiveConfig);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    archiveConfig->syncNow();
+#else
     archiveConfig->sync();
+#endif
 }
 
 void ImportMailJobInterface::importFolderArchiveConfig(const KArchiveFile *archiveconfiguration,
@@ -1018,7 +1035,11 @@ void ImportMailJobInterface::importFolderArchiveConfig(const KArchiveFile *archi
         }
     }
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    archiveConfig->syncNow();
+#else
     archiveConfig->sync();
+#endif
 }
 
 void ImportMailJobInterface::copyMailArchiveConfig(const KSharedConfig::Ptr &archiveConfigOrigin, const KSharedConfig::Ptr &archiveConfigDestination)
@@ -1126,7 +1147,11 @@ void ImportMailJobInterface::importTemplatesConfig(const KArchiveFile *templates
             }
         }
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    templateConfig->syncNow();
+#else
     templateConfig->sync();
+#endif
 }
 
 void ImportMailJobInterface::importKmailConfig(const KArchiveFile *kmailsnippet, const QString &kmail2rc, const QString &filename, const QString &prefix)
@@ -1275,7 +1300,11 @@ void ImportMailJobInterface::importKmailConfig(const KArchiveFile *kmailsnippet,
         }
     }
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    kmailConfig->syncNow();
+#else
     kmailConfig->sync();
+#endif
     emitInfo(i18n("\"%1\" migration done.", filename));
 }
 
@@ -1337,7 +1366,11 @@ void ImportMailJobInterface::mergeLdapConfig(const KArchiveFile *archivefile, co
         grpExisting.writeEntry(u"UserFilter%1"_s.arg(numberHosts), grpImporting.readEntry(u"UserFilter%1"_s.arg(i), 0));
     }
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    grpExisting.syncNow();
+#else
     grpExisting.sync();
+#endif
 }
 
 void ImportMailJobInterface::mergeUnifiedMailBoxConfig(const KArchiveFile *archivefile, const QString &filename, const QString &prefix)
@@ -1353,7 +1386,11 @@ void ImportMailJobInterface::mergeUnifiedMailBoxConfig(const KArchiveFile *archi
     KSharedConfig::Ptr importingMailArchiveConfig = KSharedConfig::openConfig(copyToDirName + u'/' + filename);
 
     copyUnifiedMailBoxConfig(importingMailArchiveConfig, existingConfig);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    existingConfig->syncNow();
+#else
     existingConfig->sync();
+#endif
 }
 
 void ImportMailJobInterface::mergeKmailSnippetConfig(const KArchiveFile *archivefile, const QString &filename, const QString &prefix)
@@ -1383,7 +1420,11 @@ void ImportMailJobInterface::mergeMailArchiveConfig(const KArchiveFile *archivef
     KSharedConfig::Ptr importingMailArchiveConfig = KSharedConfig::openConfig(copyToDirName + u'/' + filename);
 
     copyMailArchiveConfig(importingMailArchiveConfig, existingConfig);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    existingConfig->syncNow();
+#else
     existingConfig->sync();
+#endif
 }
 
 void ImportMailJobInterface::mergeArchiveMailAgentConfig(const KArchiveFile *archivefile, const QString &filename, const QString &prefix)
@@ -1399,7 +1440,11 @@ void ImportMailJobInterface::mergeArchiveMailAgentConfig(const KArchiveFile *arc
     KSharedConfig::Ptr importingArchiveMailAgentConfig = KSharedConfig::openConfig(copyToDirName + u'/' + filename);
 
     copyArchiveMailAgentConfigGroup(importingArchiveMailAgentConfig, existingConfig);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    existingConfig->syncNow();
+#else
     existingConfig->sync();
+#endif
 }
 
 void ImportMailJobInterface::mergeSieveTemplate(const KArchiveFile *archivefile, const QString &filename, const QString &prefix)
@@ -1427,10 +1472,18 @@ void ImportMailJobInterface::mergeSieveTemplate(const KArchiveFile *archivefile,
         newTemplateDefineGrp.writeEntry(u"Name"_s, templateDefine.readEntry(u"Name"_s));
         newTemplateDefineGrp.writeEntry(u"Text"_s, templateDefine.readEntry(u"Text"_s));
         ++numberOfExistingTemplate;
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        newTemplateDefineGrp.syncNow();
+#else
         newTemplateDefineGrp.sync();
+#endif
     }
     grpExisting.writeEntry(u"templateCount"_s, numberOfExistingTemplate);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    grpExisting.syncNow();
+#else
     grpExisting.sync();
+#endif
 }
 
 void ImportMailJobInterface::convertCollectionStrToAkonadiId(const KSharedConfig::Ptr &config, const QString &groupName, const QString &key)

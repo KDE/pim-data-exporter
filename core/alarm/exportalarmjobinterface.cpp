@@ -8,6 +8,7 @@
 using namespace Qt::Literals::StringLiterals;
 
 #include <KLocalizedString>
+#include <kconfig_version.h>
 
 #include <KConfigGroup>
 #include <QTemporaryFile>
@@ -127,7 +128,11 @@ void ExportAlarmJobInterface::backupConfig()
             convertCollectionIdsToRealPath(group, selectionKey);
         }
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        kalarmConfig->syncNow();
+#else
         kalarmConfig->sync();
+#endif
         backupFile(tmp.fileName(), Utils::configsPath(), kalarmStr);
         delete kalarmConfig;
     }

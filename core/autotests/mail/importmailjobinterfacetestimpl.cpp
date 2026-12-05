@@ -16,6 +16,7 @@ using namespace Qt::Literals::StringLiterals;
 #include <KConfigGroup>
 #include <KIdentityManagementCore/Identity>
 #include <QTest>
+#include <kconfig_version.h>
 
 #define REMOVE_TEMPORARY_DIRECTORIES 1
 
@@ -103,7 +104,11 @@ void ImportMailJobInterfaceTestImpl::addNewIdentity(const QString &name, KConfig
     mIdentityUoid++;
     identity.setUoid(value);
     group.writeEntry(u"Name"_s, uniqueName);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 
     KConfig config(extractPath() + u"/identities/emailidentities"_s);
 

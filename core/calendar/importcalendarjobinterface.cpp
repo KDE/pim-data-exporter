@@ -15,6 +15,7 @@ using namespace Qt::Literals::StringLiterals;
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KZip>
+#include <kconfig_version.h>
 
 #include "pimdataexportcore_debug.h"
 
@@ -239,7 +240,11 @@ void ImportCalendarJobInterface::importkorganizerConfig(const KArchiveFile *file
     convertCollectionListStrToAkonadiId(korganizerConfig, u"CollectionTreeView"_s, u"Expansion"_s, true);
     convertCollectionListStrToAkonadiId(korganizerConfig, u"GlobalCollectionView"_s, u"Expansion"_s, true);
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    korganizerConfig->syncNow();
+#else
     korganizerConfig->sync();
+#endif
 }
 
 void ImportCalendarJobInterface::importKalendarConfig(const KArchiveFile *file, const QString &config, const QString &filename, const QString &prefix)
@@ -249,7 +254,11 @@ void ImportCalendarJobInterface::importKalendarConfig(const KArchiveFile *file, 
 
     convertCollectionListStrToAkonadiId(kalendarConfig, u"GlobalCollectionSelection"_s, u"Selection"_s, true);
     convertResourceColors(kalendarConfig);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    kalendarConfig->syncNow();
+#else
     kalendarConfig->sync();
+#endif
 }
 
 void ImportCalendarJobInterface::importeventViewConfig(const KArchiveFile *file, const QString &config, const QString &filename, const QString &prefix)
@@ -257,7 +266,11 @@ void ImportCalendarJobInterface::importeventViewConfig(const KArchiveFile *file,
     copyToFile(file, config, filename, prefix);
     KSharedConfig::Ptr eventviewConfig = KSharedConfig::openConfig(config);
     convertResourceColors(eventviewConfig);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    eventviewConfig->syncNow();
+#else
     eventviewConfig->sync();
+#endif
 }
 
 void ImportCalendarJobInterface::convertResourceColors(const KSharedConfig::Ptr &config)

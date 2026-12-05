@@ -8,6 +8,7 @@
 using namespace Qt::Literals::StringLiterals;
 
 #include <KLocalizedString>
+#include <kconfig_version.h>
 
 #include <KConfigGroup>
 #include <QFileInfo>
@@ -140,7 +141,11 @@ void ExportAddressbookJobInterface::backupConfig()
             currentKey = u"Selection"_s;
             convertCollectionToRealPath(group, currentKey);
         }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        kaddressBookConfig->syncNow();
+#else
         kaddressBookConfig->sync();
+#endif
         backupFile(tmp.fileName(), Utils::configsPath(), kaddressbookStr);
         delete kaddressBookConfig;
     }

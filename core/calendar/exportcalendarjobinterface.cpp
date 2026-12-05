@@ -8,6 +8,7 @@
 using namespace Qt::Literals::StringLiterals;
 
 #include <KLocalizedString>
+#include <kconfig_version.h>
 
 #include <KConfigGroup>
 #include <QTemporaryFile>
@@ -132,7 +133,11 @@ void ExportCalendarJobInterface::exportEventViewConfig()
         KConfig *eventviewConfig = eventviews->copyTo(tmp.fileName());
         exportResourceColors(eventviewConfig);
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        eventviewConfig->syncNow();
+#else
         eventviewConfig->sync();
+#endif
         backupFile(tmp.fileName(), Utils::configsPath(), eventviewsrcStr);
         delete eventviewConfig;
     }
@@ -184,7 +189,11 @@ void ExportCalendarJobInterface::exportKalendarConfig()
         }
 
         exportResourceColors(kalendarConfig);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        kalendarConfig->syncNow();
+#else
         kalendarConfig->sync();
+#endif
         backupFile(tmp.fileName(), Utils::configsPath(), kalendarStr);
         delete kalendarConfig;
     }
@@ -226,7 +235,11 @@ void ExportCalendarJobInterface::exportKorganizerConfig()
             convertCollectionListToRealPath(group, selectionKey);
         }
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        korganizerConfig->syncNow();
+#else
         korganizerConfig->sync();
+#endif
         backupFile(tmp.fileName(), Utils::configsPath(), korganizerStr);
         delete korganizerConfig;
     }

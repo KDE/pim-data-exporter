@@ -16,6 +16,7 @@ using namespace Qt::Literals::StringLiterals;
 #include <KLocalizedString>
 #include <KZip>
 #include <QTemporaryFile>
+#include <kconfig_version.h>
 
 #include "pimdataexportcore_debug.h"
 #include "resourceconverterimpl.h"
@@ -138,7 +139,11 @@ void ExportMailJobInterface::backupTransports()
         }
         KConfig *config = mailtransportsConfig->copyTo(tmp.fileName());
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        config->syncNow();
+#else
         config->sync();
+#endif
         const bool fileAdded = archive()->addLocalFile(tmp.fileName(), Utils::transportsPath() + u"mailtransports"_s);
         delete config;
         if (fileAdded) {
@@ -239,7 +244,11 @@ void ExportMailJobInterface::backupConfig()
                 }
             }
         }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        archiveConfig->syncNow();
+#else
         archiveConfig->sync();
+#endif
 
         backupFile(tmp.fileName(), Utils::configsPath(), folderMailArchiveStr);
         delete archiveConfig;
@@ -270,7 +279,11 @@ void ExportMailJobInterface::backupConfig()
             const QString sourceKey(u"sources"_s);
             convertCollectionListToRealPath(oldGroup, sourceKey);
         }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        archiveConfig->syncNow();
+#else
         archiveConfig->sync();
+#endif
 
         backupFile(tmp.fileName(), Utils::configsPath(), unifiedMailBoxStr);
         delete archiveConfig;
@@ -305,7 +318,11 @@ void ExportMailJobInterface::backupConfig()
                 oldGroup.deleteGroup();
             }
         }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        archiveConfig->syncNow();
+#else
         archiveConfig->sync();
+#endif
 
         backupFile(tmp.fileName(), Utils::configsPath(), archiveMailAgentConfigurationStr);
         delete archiveConfig;
@@ -337,7 +354,11 @@ void ExportMailJobInterface::backupConfig()
                 oldGroup.deleteGroup();
             }
         }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        templateConfig->syncNow();
+#else
         templateConfig->sync();
+#endif
 
         backupFile(tmp.fileName(), Utils::configsPath(), templatesconfigurationrcStr);
         delete templateConfig;
@@ -542,7 +563,11 @@ void ExportMailJobInterface::backupConfig()
             searchGroup.deleteGroup();
         }
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        kmailConfig->syncNow();
+#else
         kmailConfig->sync();
+#endif
         backupFile(tmp.fileName(), Utils::configsPath(), kmailStr);
         delete kmailConfig;
     }
@@ -602,7 +627,11 @@ void ExportMailJobInterface::backupIdentity()
             }
         }
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        identityConfig->syncNow();
+#else
         identityConfig->sync();
+#endif
         const bool fileAdded = archive()->addLocalFile(tmp.fileName(), Utils::identitiesPath() + u"emailidentities"_s);
         delete identityConfig;
         if (fileAdded) {

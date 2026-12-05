@@ -13,6 +13,7 @@ using namespace Qt::Literals::StringLiterals;
 #include <KMessageBox>
 #include <KZip>
 #include <PimCommon/PimUtil>
+#include <kconfig_version.h>
 
 #include <KConfigGroup>
 #include <KSharedConfig>
@@ -284,7 +285,11 @@ void ShowArchiveStructureDialog::writeConfig()
 {
     KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myShowArchiveStructureDialogGroupName));
     KWindowConfig::saveWindowSize(windowHandle(), group);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 #include "moc_showarchivestructuredialog.cpp"

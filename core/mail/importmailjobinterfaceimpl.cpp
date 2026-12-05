@@ -17,6 +17,7 @@ using namespace Qt::Literals::StringLiterals;
 #include <MailCommon/FilterImporterExporter>
 #include <MailCommon/FilterManager>
 #include <PimCommonAkonadi/CreateResource>
+#include <kconfig_version.h>
 using namespace Akonadi;
 
 ImportMailJobInterfaceImpl::ImportMailJobInterfaceImpl(QObject *parent, Utils::StoredTypes typeSelected, ArchiveStorage *archiveStorage, int numberOfStep)
@@ -109,7 +110,11 @@ void ImportMailJobInterfaceImpl::addNewIdentity(const QString &name, KConfigGrou
     const QString uniqueName = uniqueIdentityName(name);
     KIdentityManagementCore::Identity *identity = &mIdentityManager->newFromScratch(uniqueName);
     group.writeEntry(u"Identity"_s, uniqueName);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 
     identity->readConfig(group);
 

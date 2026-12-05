@@ -13,6 +13,7 @@ using namespace Qt::Literals::StringLiterals;
 #include <KSharedConfig>
 #include <QDialogButtonBox>
 #include <QHBoxLayout>
+#include <kconfig_version.h>
 
 #if PIMDATAEXPORTER_WITH_KUSERFEEDBACK
 #include "userfeedback/userfeedbackmanager.h"
@@ -93,7 +94,11 @@ void PimDataExporterConfigureDialog::writeConfig()
 {
     KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myPimDataExporterConfigureDialogGroupName));
     KWindowConfig::saveWindowSize(windowHandle(), group);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 #include "moc_pimdataexporterconfiguredialog.cpp"
