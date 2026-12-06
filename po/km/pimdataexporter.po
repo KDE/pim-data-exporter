@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: backupmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-21 01:12+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2012-12-31 14:00+0700\n"
 "Last-Translator: sutha <sutha@khmeros.info>\n"
 "Language-Team: Khmer <support@khmeros>\n"
@@ -127,8 +127,8 @@ msgid "\"%1\" was restored."
 msgstr "MBox \"%1\" ត្រូវបាន​បម្រុង​ទុក ។"
 
 #: core/abstractimportexportjob.cpp:385
-#: core/addressbook/importaddressbookjobinterface.cpp:233
-#: core/mail/importmailjobinterface.cpp:424
+#: core/addressbook/importaddressbookjobinterface.cpp:238
+#: core/mail/importmailjobinterface.cpp:425
 #, kde-format
 msgid "Resources restored."
 msgstr "បាន​ស្ដារ​ធនធាន ។"
@@ -184,86 +184,86 @@ msgstr "ឯកសារ MBox \"%1\" មិនអាច​បន្ថែម​�
 msgid "Directory \"%1\" cannot be added to backup file."
 msgstr "ឯកសារ MBox \"%1\" មិនអាច​បន្ថែម​ទៅ​ឯកសារ​បម្រុ​ងទុកបាន​ទេ ។"
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:29
+#: core/addressbook/exportaddressbookjobinterface.cpp:30
 #, kde-format
 msgid "Start export KAddressBook settings..."
 msgstr ""
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:30
+#: core/addressbook/exportaddressbookjobinterface.cpp:31
 #, kde-format
 msgid "Export KAddressBook settings"
 msgstr ""
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:43
-#: core/alarm/exportalarmjobinterface.cpp:84
-#: core/calendar/exportcalendarjobinterface.cpp:96
-#: core/mail/exportmailjobinterface.cpp:669
+#: core/addressbook/exportaddressbookjobinterface.cpp:44
+#: core/alarm/exportalarmjobinterface.cpp:85
+#: core/calendar/exportcalendarjobinterface.cpp:97
+#: core/mail/exportmailjobinterface.cpp:698
 #, kde-format
 msgid "Backing up resources..."
 msgstr "កំពុង​បម្រុងទុក​ធនធាន..."
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:103
-#: core/alarm/exportalarmjobinterface.cpp:76
-#: core/calendar/exportcalendarjobinterface.cpp:75
-#: core/mail/exportmailjobinterface.cpp:691
+#: core/addressbook/exportaddressbookjobinterface.cpp:104
+#: core/alarm/exportalarmjobinterface.cpp:77
+#: core/calendar/exportcalendarjobinterface.cpp:76
+#: core/mail/exportmailjobinterface.cpp:720
 #, kde-format
 msgid "Resources backup done."
 msgstr "បាន​ធ្វើ​ការ​បម្រុងទុក​ធនធាន ។"
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:110
+#: core/addressbook/exportaddressbookjobinterface.cpp:111
 #: core/akregator/exportakregatorjobinterface.cpp:74
-#: core/alarm/exportalarmjobinterface.cpp:109
-#: core/calendar/exportcalendarjobinterface.cpp:237
-#: core/mail/exportmailjobinterface.cpp:172
+#: core/alarm/exportalarmjobinterface.cpp:110
+#: core/calendar/exportcalendarjobinterface.cpp:250
+#: core/mail/exportmailjobinterface.cpp:177
 #, kde-format
 msgid "Backing up config..."
 msgstr "កំពុង​បម្រុងទុក​ការ​កំណត់​រចនាសម្ព័ន្ធ..."
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:153
+#: core/addressbook/exportaddressbookjobinterface.cpp:158
 #: core/akregator/exportakregatorjobinterface.cpp:81
-#: core/alarm/exportalarmjobinterface.cpp:137
-#: core/calendar/exportcalendarjobinterface.cpp:257
-#: core/mail/exportmailjobinterface.cpp:550
+#: core/alarm/exportalarmjobinterface.cpp:142
+#: core/calendar/exportcalendarjobinterface.cpp:270
+#: core/mail/exportmailjobinterface.cpp:575
 #, kde-format
 msgid "Config backup done."
 msgstr "បាន​ធ្វើការ​បម្រុងទុក​ការ​កំណត់​រចនាសម្ព័ន្ធ ។"
 
-#: core/addressbook/importaddressbookjobinterface.cpp:43
+#: core/addressbook/importaddressbookjobinterface.cpp:44
 #, kde-format
 msgid "Starting to import KAddressBook settings..."
 msgstr ""
 
-#: core/addressbook/importaddressbookjobinterface.cpp:45
+#: core/addressbook/importaddressbookjobinterface.cpp:46
 #, kde-format
 msgid "Import KAddressBook settings"
 msgstr ""
 
-#: core/addressbook/importaddressbookjobinterface.cpp:94
+#: core/addressbook/importaddressbookjobinterface.cpp:95
 #: core/akregator/importakregatorjobinterface.cpp:95
-#: core/alarm/importalarmjobinterface.cpp:83
-#: core/calendar/importcalendarjobinterface.cpp:92
+#: core/alarm/importalarmjobinterface.cpp:84
+#: core/calendar/importcalendarjobinterface.cpp:93
 #, fuzzy, kde-format
 #| msgid "Restore mails..."
 msgid "Restore configs..."
 msgstr "ស្ដារ​សំបុត្រ..."
 
-#: core/addressbook/importaddressbookjobinterface.cpp:111
+#: core/addressbook/importaddressbookjobinterface.cpp:112
 #: core/akregator/importakregatorjobinterface.cpp:101
-#: core/alarm/importalarmjobinterface.cpp:99
-#: core/calendar/importcalendarjobinterface.cpp:229
-#: core/mail/importmailjobinterface.cpp:862
+#: core/alarm/importalarmjobinterface.cpp:100
+#: core/calendar/importcalendarjobinterface.cpp:230
+#: core/mail/importmailjobinterface.cpp:867
 #, kde-format
 msgid "Config restored."
 msgstr "បាន​ស្ដារ​ការ​កំណត់​រចនាសម្ព័ន្ធ ។"
 
-#: core/addressbook/importaddressbookjobinterface.cpp:164
-#: core/addressbook/importaddressbookjobinterface.cpp:165
-#: core/alarm/importalarmjobinterface.cpp:115
-#: core/alarm/importalarmjobinterface.cpp:116
-#: core/calendar/importcalendarjobinterface.cpp:282
-#: core/calendar/importcalendarjobinterface.cpp:283
-#: core/mail/importmailjobinterface.cpp:199
+#: core/addressbook/importaddressbookjobinterface.cpp:169
+#: core/addressbook/importaddressbookjobinterface.cpp:170
+#: core/alarm/importalarmjobinterface.cpp:120
+#: core/alarm/importalarmjobinterface.cpp:121
+#: core/calendar/importcalendarjobinterface.cpp:295
+#: core/calendar/importcalendarjobinterface.cpp:296
 #: core/mail/importmailjobinterface.cpp:200
+#: core/mail/importmailjobinterface.cpp:201
 #, kde-format
 msgid "Restore resources..."
 msgstr "ស្ដារ​ធនធាន..."
@@ -318,22 +318,22 @@ msgstr "ស្ដារ​ទិន្នន័យ..."
 msgid "Data restored."
 msgstr "បាន​ស្ដារ​សំបុត្រ ។"
 
-#: core/alarm/exportalarmjobinterface.cpp:28
+#: core/alarm/exportalarmjobinterface.cpp:29
 #, kde-format
 msgid "Start export KAlarm settings..."
 msgstr ""
 
-#: core/alarm/exportalarmjobinterface.cpp:29
+#: core/alarm/exportalarmjobinterface.cpp:30
 #, kde-format
 msgid "Export KAlarm settings"
 msgstr ""
 
-#: core/alarm/importalarmjobinterface.cpp:33
+#: core/alarm/importalarmjobinterface.cpp:34
 #, kde-format
 msgid "Starting to import KAlarm settings..."
 msgstr ""
 
-#: core/alarm/importalarmjobinterface.cpp:34
+#: core/alarm/importalarmjobinterface.cpp:35
 #, kde-format
 msgid "Import KAlarm settings"
 msgstr ""
@@ -344,7 +344,7 @@ msgid "Archive cannot be opened in write mode."
 msgstr "មិន​អាច​បើក​ប័ណ្ណសារ​ក្នុង​របៀប​សរសេរ​បាន​ទេ ។"
 
 #: core/archivestorage.cpp:45 core/utils.cpp:134
-#: gui/dialog/showarchivestructuredialog.cpp:185
+#: gui/dialog/showarchivestructuredialog.cpp:186
 #, kde-format
 msgid "Archive cannot be opened in read mode."
 msgstr "មិន​អាច​បើកប័ណ្ណសារ​ក្នុង​របៀប​អាន​បាន​ទេ ។"
@@ -369,92 +369,92 @@ msgstr "MBox \"%1\" ត្រូវបាន​បម្រុង​ទុក �
 msgid "\"%1\" file cannot be added to backup file."
 msgstr "ឯកសារ MBox \"%1\" មិនអាច​បន្ថែម​ទៅ​ឯកសារ​បម្រុ​ងទុកបាន​ទេ ។"
 
-#: core/calendar/exportcalendarjobinterface.cpp:82
+#: core/calendar/exportcalendarjobinterface.cpp:83
 #, kde-format
 msgid "Start export KOrganizer settings..."
 msgstr ""
 
-#: core/calendar/exportcalendarjobinterface.cpp:83
+#: core/calendar/exportcalendarjobinterface.cpp:84
 #, kde-format
 msgid "Export KOrganizer settings"
 msgstr ""
 
-#: core/calendar/importcalendarjobinterface.cpp:37
+#: core/calendar/importcalendarjobinterface.cpp:38
 #, kde-format
 msgid "Starting to import KOrganizer settings..."
 msgstr ""
 
-#: core/calendar/importcalendarjobinterface.cpp:39
+#: core/calendar/importcalendarjobinterface.cpp:40
 #, kde-format
 msgid "Import KOrganizer settings"
 msgstr ""
 
-#: core/mail/exportmailjobinterface.cpp:45
+#: core/mail/exportmailjobinterface.cpp:46
 #, kde-format
 msgid "Start export KMail settings..."
 msgstr ""
 
-#: core/mail/exportmailjobinterface.cpp:46
+#: core/mail/exportmailjobinterface.cpp:47
 #, kde-format
 msgid "Export KMail settings"
 msgstr ""
 
-#: core/mail/exportmailjobinterface.cpp:114
+#: core/mail/exportmailjobinterface.cpp:115
 #, fuzzy, kde-format
 #| msgid "Backing up identity..."
 msgid "Backing up Folder Attributes..."
 msgstr "កំពុង​បម្រុងទុក​អត្តសញ្ញាណ..."
 
-#: core/mail/exportmailjobinterface.cpp:116
+#: core/mail/exportmailjobinterface.cpp:117
 #, kde-format
 msgid "Backing up Mails..."
 msgstr "កំពុង​បម្រុង​ទុក​សំបុត្រ..."
 
-#: core/mail/exportmailjobinterface.cpp:117
+#: core/mail/exportmailjobinterface.cpp:118
 #, fuzzy, kde-format
 #| msgid "Restore resources..."
 msgid "Start export resource..."
 msgstr "ស្ដារ​ធនធាន..."
 
-#: core/mail/exportmailjobinterface.cpp:125
+#: core/mail/exportmailjobinterface.cpp:126
 #, kde-format
 msgid "Backing up transports..."
 msgstr "កំពុង​បម្រុងទុក​ការ​ដឹក​ជញ្ជូន..."
 
-#: core/mail/exportmailjobinterface.cpp:130
-#: core/mail/exportmailjobinterface.cpp:145
+#: core/mail/exportmailjobinterface.cpp:131
+#: core/mail/exportmailjobinterface.cpp:150
 #, kde-format
 msgid "Transports backup done."
 msgstr "បាន​ធ្វើ​​បម្រុងទុក​កា​រដឹក​ជញ្ជូន ។"
 
-#: core/mail/exportmailjobinterface.cpp:136
+#: core/mail/exportmailjobinterface.cpp:137
 #, fuzzy, kde-format
 #| msgid "Filters cannot be exported."
 msgid "Transports cannot be exported."
 msgstr "តម្រង​មិន​អាច​ត្រូវ​បាន​នាំចេញ​ទេ ។"
 
-#: core/mail/exportmailjobinterface.cpp:147
+#: core/mail/exportmailjobinterface.cpp:152
 #, kde-format
 msgid "Transport file cannot be added to backup file."
 msgstr "មិន​អាច​​បន្ថែម​ឯកសារ​ដឹក​ជញ្ជូន​ទៅ​ឯកសារ​បម្រុង​ទុក​បាន​ទេ ។"
 
-#: core/mail/exportmailjobinterface.cpp:555
+#: core/mail/exportmailjobinterface.cpp:580
 #, kde-format
 msgid "Backing up identity..."
 msgstr "កំពុង​បម្រុងទុក​អត្តសញ្ញាណ..."
 
-#: core/mail/exportmailjobinterface.cpp:596
+#: core/mail/exportmailjobinterface.cpp:621
 #, fuzzy, kde-format
 #| msgid "vcard file \"%1\" cannot be saved."
 msgid "vCard file \"%1\" cannot be saved."
 msgstr "មិន​អាច​រក្សាទុក \"%1\" ឯកសារ vcard ។"
 
-#: core/mail/exportmailjobinterface.cpp:609
+#: core/mail/exportmailjobinterface.cpp:638
 #, kde-format
 msgid "Identity backup done."
 msgstr "បាន​ធ្វើ​ការ​បម្រុងទុក​អត្តសញ្ញាណ ។"
 
-#: core/mail/exportmailjobinterface.cpp:611
+#: core/mail/exportmailjobinterface.cpp:640
 #, kde-format
 msgid "Identity file cannot be added to backup file."
 msgstr "មិន​អាច​បន្ថែម​ឯកសារ​អត្តសញ្ញាណ​ទៅ​ឯកសារ​បម្រុងទុក​បាន​ទេ ។"
@@ -482,112 +482,112 @@ msgstr "កំពុង​បម្រុងទុក​អត្តសញ្ញ
 msgid "Folder Attributes cannot be exported."
 msgstr "តម្រង​មិន​អាច​ត្រូវ​បាន​នាំចេញ​ទេ ។"
 
-#: core/mail/importmailjobinterface.cpp:43
+#: core/mail/importmailjobinterface.cpp:44
 #, kde-format
 msgid "Starting to import KMail settings..."
 msgstr ""
 
-#: core/mail/importmailjobinterface.cpp:44
+#: core/mail/importmailjobinterface.cpp:45
 #, kde-format
 msgid "Import KMail settings"
 msgstr ""
 
-#: core/mail/importmailjobinterface.cpp:169
-#: core/mail/importmailjobinterface.cpp:175
+#: core/mail/importmailjobinterface.cpp:170
+#: core/mail/importmailjobinterface.cpp:176
 #, kde-format
 msgid "Restore transports..."
 msgstr "ស្ដារ​កា​រដឹក​ជញ្ជូន..."
 
-#: core/mail/importmailjobinterface.cpp:173
+#: core/mail/importmailjobinterface.cpp:174
 #, kde-format
 msgid "mailtransports file could not be found in the archive."
 msgstr "រក​មិន​ឃើញ​ឯកសារ mailtransports នៅ​ក្នុង​ប័ណ្ណសារ ។"
 
-#: core/mail/importmailjobinterface.cpp:188
+#: core/mail/importmailjobinterface.cpp:189
 #, kde-format
 msgid "Transports restored."
 msgstr "បាន​ស្ដារ​ការ​ដឹកជញ្ជូន ។"
 
-#: core/mail/importmailjobinterface.cpp:190
+#: core/mail/importmailjobinterface.cpp:191
 #, kde-format
 msgid "Failed to restore transports file."
 msgstr "បាន​បរាជ័យ​ក្នុង​ការ​ស្ដារ​ឯកសារ​ដឹក​ជញ្ជូន ។"
 
-#: core/mail/importmailjobinterface.cpp:436
-#: core/mail/importmailjobinterface.cpp:438
+#: core/mail/importmailjobinterface.cpp:437
+#: core/mail/importmailjobinterface.cpp:439
 #, kde-format
 msgid "Restore mails..."
 msgstr "ស្ដារ​សំបុត្រ..."
 
-#: core/mail/importmailjobinterface.cpp:555
+#: core/mail/importmailjobinterface.cpp:556
 #, kde-format
 msgid "Mails restored."
 msgstr "បាន​ស្ដារ​សំបុត្រ ។"
 
-#: core/mail/importmailjobinterface.cpp:562
+#: core/mail/importmailjobinterface.cpp:563
 #, fuzzy, kde-format
 #| msgid "Restore mails..."
 msgid "Restore config..."
 msgstr "ស្ដារ​សំបុត្រ..."
 
-#: core/mail/importmailjobinterface.cpp:565
+#: core/mail/importmailjobinterface.cpp:566
 #, kde-format
 msgid "filters file could not be found in the archive."
 msgstr "រក​មិន​ឃើញ​​ឯកសារ​តម្រង​នៅ​ក្នុង​ប័ណ្ណសារ ។"
 
-#: core/mail/importmailjobinterface.cpp:569
+#: core/mail/importmailjobinterface.cpp:570
 #, fuzzy, kde-format
 #| msgid "Restore mails..."
 msgid "Restore filters..."
 msgstr "ស្ដារ​សំបុត្រ..."
 
-#: core/mail/importmailjobinterface.cpp:618
+#: core/mail/importmailjobinterface.cpp:623
 #, fuzzy, kde-format
 #| msgid "Mails restored."
 msgid "Filters restored."
 msgstr "បាន​ស្ដារ​សំបុត្រ ។"
 
-#: core/mail/importmailjobinterface.cpp:894
 #: core/mail/importmailjobinterface.cpp:899
+#: core/mail/importmailjobinterface.cpp:904
 #, fuzzy, kde-format
 #| msgid "Restore identities..."
 msgid "Restoring identities..."
 msgstr "ស្ដារ​អត្តសញ្ញាណ..."
 
-#: core/mail/importmailjobinterface.cpp:897
+#: core/mail/importmailjobinterface.cpp:902
 #, kde-format
 msgid "emailidentities file could not be found in the archive."
 msgstr "រក​មិន​ឃើញ​ឯកសារ emailidentities នៅ​ក្នុង​ប័ណ្ណសារ ។"
 
-#: core/mail/importmailjobinterface.cpp:958
+#: core/mail/importmailjobinterface.cpp:963
 #, kde-format
 msgid "Identities restored."
 msgstr "បាន​ស្ដារ​អត្តសញ្ញាណ ។"
 
-#: core/mail/importmailjobinterface.cpp:960
+#: core/mail/importmailjobinterface.cpp:965
 #, kde-format
 msgid "Failed to restore identity file."
 msgstr "បាន​បរាជ័យ​ក្នុងការ​ស្ដារ​​ឯកសារ​អត្តសញ្ញាណ ។"
 
-#: core/mail/importmailjobinterface.cpp:1279
+#: core/mail/importmailjobinterface.cpp:1308
 #, fuzzy, kde-format
 #| msgid "\"%1\" backup done."
 msgid "\"%1\" migration done."
 msgstr "បាន​ធ្វើ​ការ​បម្រុងទុក \"%1\" រួច​រាល់ ។"
 
-#: core/mail/importmailjobinterfaceimpl.cpp:38
+#: core/mail/importmailjobinterfaceimpl.cpp:39
 #, fuzzy, kde-format
 #| msgid "Backing up identity..."
 msgid "Restoring folder attributes..."
 msgstr "កំពុង​បម្រុងទុក​អត្តសញ្ញាណ..."
 
-#: core/mail/importmailjobinterfaceimpl.cpp:44
+#: core/mail/importmailjobinterfaceimpl.cpp:45
 #, fuzzy, kde-format
 #| msgid "Backing up identity..."
 msgid "Restoring Folder Attributes done."
 msgstr "កំពុង​បម្រុងទុក​អត្តសញ្ញាណ..."
 
-#: core/mail/importmailjobinterfaceimpl.cpp:48
+#: core/mail/importmailjobinterfaceimpl.cpp:49
 #, fuzzy, kde-format
 #| msgid "Filters cannot be exported."
 msgid "Folder Attributes cannot be restored."
@@ -623,7 +623,7 @@ msgstr ""
 msgid "Restoring data from '%1' done."
 msgstr ""
 
-#: core/pimdatabackupthread.cpp:33 core/resourceconverterbase.cpp:177
+#: core/pimdatabackupthread.cpp:33 core/resourceconverterbase.cpp:178
 #, kde-format
 msgid "Impossible to open temporary file."
 msgstr ""
@@ -638,12 +638,12 @@ msgstr ""
 msgid "Impossible to backup \"%1\"."
 msgstr ""
 
-#: core/resourceconverterbase.cpp:199 core/resourceconverterbase.cpp:208
+#: core/resourceconverterbase.cpp:204 core/resourceconverterbase.cpp:213
 #, kde-format
 msgid "Resource file \"%1\" cannot be added to backup file."
 msgstr "មិន​អាច​បន្ថែម​ឯកសារ​ធនធាន \"%1\" ទៅ​ឯកសារ​បម្រុងទុក​បាន​ទេ ។"
 
-#: core/resourceconverterbase.cpp:211
+#: core/resourceconverterbase.cpp:216
 #, kde-format
 msgid "Resource config file \"%1\" doesn't exist."
 msgstr ""
@@ -704,36 +704,36 @@ msgstr "កំណត់​រចនាសម្ព័ន្ធ"
 msgid "Data"
 msgstr ""
 
-#: gui/dialog/backupfilestructureinfodialog.cpp:35
+#: gui/dialog/backupfilestructureinfodialog.cpp:36
 #, kde-format
 msgctxt "@title:window"
 msgid "Archive File Structure"
 msgstr ""
 
-#: gui/dialog/backupfilestructureinfodialog.cpp:37
+#: gui/dialog/backupfilestructureinfodialog.cpp:38
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Backup Archive Structure:"
 msgstr ""
 
-#: gui/dialog/backupfilestructureinfodialog.cpp:63
+#: gui/dialog/backupfilestructureinfodialog.cpp:64
 #, kde-format
 msgid "backup-structure.txt file was not found."
 msgstr ""
 
-#: gui/dialog/pimdataexporterconfiguredialog.cpp:35
+#: gui/dialog/pimdataexporterconfiguredialog.cpp:36
 #, fuzzy, kde-format
 #| msgid "PIM Setting Exporter"
 msgctxt "@title:window"
 msgid "Configure PimDataExporter"
 msgstr "កម្មវិធី​នាំចេញ​ការ​កំណត់​របស់ PIM"
 
-#: gui/dialog/pimdataexporterconfiguredialog.cpp:40
+#: gui/dialog/pimdataexporterconfiguredialog.cpp:41
 #, kde-format
 msgid "General"
 msgstr ""
 
-#: gui/dialog/pimdataexporterconfiguredialog.cpp:55
+#: gui/dialog/pimdataexporterconfiguredialog.cpp:56
 #, kde-format
 msgid "User Feedback"
 msgstr ""
@@ -764,7 +764,7 @@ msgid "Select Type"
 msgstr "ជ្រើស​ប្រភេទ"
 
 #: gui/dialog/selectiontypedialog.cpp:54
-#: gui/dialog/synchronizeresourcedialog.cpp:48
+#: gui/dialog/synchronizeresourcedialog.cpp:49
 #, fuzzy, kde-format
 #| msgid "Select Type"
 msgctxt "@action:button"
@@ -772,108 +772,108 @@ msgid "Select All"
 msgstr "ជ្រើស​ប្រភេទ"
 
 #: gui/dialog/selectiontypedialog.cpp:59
-#: gui/dialog/synchronizeresourcedialog.cpp:53
+#: gui/dialog/synchronizeresourcedialog.cpp:54
 #, fuzzy, kde-format
 #| msgid "Select Type"
 msgctxt "@action:button"
 msgid "Unselect All"
 msgstr "ជ្រើស​ប្រភេទ"
 
-#: gui/dialog/showarchivestructuredialog.cpp:42
+#: gui/dialog/showarchivestructuredialog.cpp:43
 #, kde-format
 msgctxt "@action:button"
 msgid "Extract Selected File"
 msgstr ""
 
-#: gui/dialog/showarchivestructuredialog.cpp:43
+#: gui/dialog/showarchivestructuredialog.cpp:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Open Selected File"
 msgstr ""
 
-#: gui/dialog/showarchivestructuredialog.cpp:45
+#: gui/dialog/showarchivestructuredialog.cpp:46
 #, kde-format
 msgctxt "@title:window"
 msgid "Show Archive Content on file \"%1\""
 msgstr ""
 
-#: gui/dialog/showarchivestructuredialog.cpp:53
+#: gui/dialog/showarchivestructuredialog.cpp:54
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search..."
 msgstr ""
 
-#: gui/dialog/showarchivestructuredialog.cpp:56
+#: gui/dialog/showarchivestructuredialog.cpp:57
 #, kde-format
 msgid "Save As Text..."
 msgstr ""
 
-#: gui/dialog/showarchivestructuredialog.cpp:136
+#: gui/dialog/showarchivestructuredialog.cpp:137
 #, fuzzy, kde-format
 #| msgid "Select Type"
 msgctxt "@title:window"
 msgid "Select Directory"
 msgstr "ជ្រើស​ប្រភេទ"
 
-#: gui/dialog/showarchivestructuredialog.cpp:142
+#: gui/dialog/showarchivestructuredialog.cpp:143
 #, fuzzy, kde-format
 #| msgid "\"%1\" already exists. Do you want to overwrite it?"
 msgid "Do you want to overwrite %1?"
 msgstr "មាន​ \"%1\" រួច​ហើយ ។ តើ​អ្នក​ចង់​សរសេរ​ជាន់​វា​ដែរឬទេ ?"
 
-#: gui/dialog/showarchivestructuredialog.cpp:143
+#: gui/dialog/showarchivestructuredialog.cpp:144
 #, kde-format
 msgctxt "@title:window"
 msgid "File Already Exist"
 msgstr ""
 
-#: gui/dialog/showarchivestructuredialog.cpp:151
+#: gui/dialog/showarchivestructuredialog.cpp:152
 #, kde-format
 msgid "Impossible to copy %1 in %2."
 msgstr ""
 
-#: gui/dialog/showarchivestructuredialog.cpp:174
+#: gui/dialog/showarchivestructuredialog.cpp:175
 #, kde-format
 msgctxt "qfiledialog filter files text"
 msgid "Text Files"
 msgstr ""
 
-#: gui/dialog/showarchivestructuredialog.cpp:177
+#: gui/dialog/showarchivestructuredialog.cpp:178
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Log File"
 msgstr ""
 
-#: gui/dialog/showarchivestructuredialog.cpp:185
+#: gui/dialog/showarchivestructuredialog.cpp:186
 #, kde-format
 msgctxt "@title:window"
 msgid "Cannot open archive"
 msgstr ""
 
-#: gui/dialog/showarchivestructuredialog.cpp:191
+#: gui/dialog/showarchivestructuredialog.cpp:192
 #, kde-format
 msgid "Info"
 msgstr ""
 
-#: gui/dialog/showarchivestructuredialog.cpp:193
+#: gui/dialog/showarchivestructuredialog.cpp:194
 #, kde-format
 msgid "This is not pim archive."
 msgstr ""
 
-#: gui/dialog/showarchivestructuredialog.cpp:193
+#: gui/dialog/showarchivestructuredialog.cpp:194
 #, kde-format
 msgctxt "@title:window"
 msgid "Show information"
 msgstr ""
 
-#: gui/dialog/synchronizeresourcedialog.cpp:31
+#: gui/dialog/synchronizeresourcedialog.cpp:32
 #, fuzzy, kde-format
 #| msgid "Resources"
 msgctxt "@title:window"
 msgid "Synchronize Resources"
 msgstr "ធនធាន"
 
-#: gui/dialog/synchronizeresourcedialog.cpp:34
+#: gui/dialog/synchronizeresourcedialog.cpp:35
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""

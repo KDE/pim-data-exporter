@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-21 01:12+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-06-18 21:43+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -122,8 +122,8 @@ msgid "\"%1\" was restored."
 msgstr "A(z) „%1” visszaállítva."
 
 #: core/abstractimportexportjob.cpp:385
-#: core/addressbook/importaddressbookjobinterface.cpp:233
-#: core/mail/importmailjobinterface.cpp:424
+#: core/addressbook/importaddressbookjobinterface.cpp:238
+#: core/mail/importmailjobinterface.cpp:425
 #, kde-format
 msgid "Resources restored."
 msgstr "Erőforrások visszaállítva."
@@ -173,85 +173,85 @@ msgstr "A(z) „%1” mappa hozzáadva a biztonsági mentés fájlhoz."
 msgid "Directory \"%1\" cannot be added to backup file."
 msgstr "A(z) „%1” mappa nem adható hozzá a biztonsági mentés fájlhoz."
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:29
+#: core/addressbook/exportaddressbookjobinterface.cpp:30
 #, kde-format
 msgid "Start export KAddressBook settings..."
 msgstr "A KAddressBook beállítások exportálásának indítása…"
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:30
+#: core/addressbook/exportaddressbookjobinterface.cpp:31
 #, kde-format
 msgid "Export KAddressBook settings"
 msgstr "A KAddressBokk beállításainak exportálása"
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:43
-#: core/alarm/exportalarmjobinterface.cpp:84
-#: core/calendar/exportcalendarjobinterface.cpp:96
-#: core/mail/exportmailjobinterface.cpp:669
+#: core/addressbook/exportaddressbookjobinterface.cpp:44
+#: core/alarm/exportalarmjobinterface.cpp:85
+#: core/calendar/exportcalendarjobinterface.cpp:97
+#: core/mail/exportmailjobinterface.cpp:698
 #, kde-format
 msgid "Backing up resources..."
 msgstr "Erőforrások biztonsági mentése…"
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:103
-#: core/alarm/exportalarmjobinterface.cpp:76
-#: core/calendar/exportcalendarjobinterface.cpp:75
-#: core/mail/exportmailjobinterface.cpp:691
+#: core/addressbook/exportaddressbookjobinterface.cpp:104
+#: core/alarm/exportalarmjobinterface.cpp:77
+#: core/calendar/exportcalendarjobinterface.cpp:76
+#: core/mail/exportmailjobinterface.cpp:720
 #, kde-format
 msgid "Resources backup done."
 msgstr "Az erőforrások biztonsági mentése kész."
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:110
+#: core/addressbook/exportaddressbookjobinterface.cpp:111
 #: core/akregator/exportakregatorjobinterface.cpp:74
-#: core/alarm/exportalarmjobinterface.cpp:109
-#: core/calendar/exportcalendarjobinterface.cpp:237
-#: core/mail/exportmailjobinterface.cpp:172
+#: core/alarm/exportalarmjobinterface.cpp:110
+#: core/calendar/exportcalendarjobinterface.cpp:250
+#: core/mail/exportmailjobinterface.cpp:177
 #, kde-format
 msgid "Backing up config..."
 msgstr "Beállítás biztonsági mentése…"
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:153
+#: core/addressbook/exportaddressbookjobinterface.cpp:158
 #: core/akregator/exportakregatorjobinterface.cpp:81
-#: core/alarm/exportalarmjobinterface.cpp:137
-#: core/calendar/exportcalendarjobinterface.cpp:257
-#: core/mail/exportmailjobinterface.cpp:550
+#: core/alarm/exportalarmjobinterface.cpp:142
+#: core/calendar/exportcalendarjobinterface.cpp:270
+#: core/mail/exportmailjobinterface.cpp:575
 #, kde-format
 msgid "Config backup done."
 msgstr "A beállítás biztonsági mentése kész."
 
-#: core/addressbook/importaddressbookjobinterface.cpp:43
+#: core/addressbook/importaddressbookjobinterface.cpp:44
 #, kde-format
 msgid "Starting to import KAddressBook settings..."
 msgstr "A KAddressBook beállítások importálásának indítása…"
 
-#: core/addressbook/importaddressbookjobinterface.cpp:45
+#: core/addressbook/importaddressbookjobinterface.cpp:46
 #, kde-format
 msgid "Import KAddressBook settings"
 msgstr "A KAddressBokk beállításainak importálása"
 
-#: core/addressbook/importaddressbookjobinterface.cpp:94
+#: core/addressbook/importaddressbookjobinterface.cpp:95
 #: core/akregator/importakregatorjobinterface.cpp:95
-#: core/alarm/importalarmjobinterface.cpp:83
-#: core/calendar/importcalendarjobinterface.cpp:92
+#: core/alarm/importalarmjobinterface.cpp:84
+#: core/calendar/importcalendarjobinterface.cpp:93
 #, kde-format
 msgid "Restore configs..."
 msgstr "Beállítások visszaállítása…"
 
-#: core/addressbook/importaddressbookjobinterface.cpp:111
+#: core/addressbook/importaddressbookjobinterface.cpp:112
 #: core/akregator/importakregatorjobinterface.cpp:101
-#: core/alarm/importalarmjobinterface.cpp:99
-#: core/calendar/importcalendarjobinterface.cpp:229
-#: core/mail/importmailjobinterface.cpp:862
+#: core/alarm/importalarmjobinterface.cpp:100
+#: core/calendar/importcalendarjobinterface.cpp:230
+#: core/mail/importmailjobinterface.cpp:867
 #, kde-format
 msgid "Config restored."
 msgstr "A beállítás visszaállítva."
 
-#: core/addressbook/importaddressbookjobinterface.cpp:164
-#: core/addressbook/importaddressbookjobinterface.cpp:165
-#: core/alarm/importalarmjobinterface.cpp:115
-#: core/alarm/importalarmjobinterface.cpp:116
-#: core/calendar/importcalendarjobinterface.cpp:282
-#: core/calendar/importcalendarjobinterface.cpp:283
-#: core/mail/importmailjobinterface.cpp:199
+#: core/addressbook/importaddressbookjobinterface.cpp:169
+#: core/addressbook/importaddressbookjobinterface.cpp:170
+#: core/alarm/importalarmjobinterface.cpp:120
+#: core/alarm/importalarmjobinterface.cpp:121
+#: core/calendar/importcalendarjobinterface.cpp:295
+#: core/calendar/importcalendarjobinterface.cpp:296
 #: core/mail/importmailjobinterface.cpp:200
+#: core/mail/importmailjobinterface.cpp:201
 #, kde-format
 msgid "Restore resources..."
 msgstr "Erőforrások visszaállítása…"
@@ -301,22 +301,22 @@ msgstr "Adat visszaállítása…"
 msgid "Data restored."
 msgstr "Adatok visszaállítva."
 
-#: core/alarm/exportalarmjobinterface.cpp:28
+#: core/alarm/exportalarmjobinterface.cpp:29
 #, kde-format
 msgid "Start export KAlarm settings..."
 msgstr "A KAlarm beállítások exportálásának indítása…"
 
-#: core/alarm/exportalarmjobinterface.cpp:29
+#: core/alarm/exportalarmjobinterface.cpp:30
 #, kde-format
 msgid "Export KAlarm settings"
 msgstr "A KAlarm beállításainak exportálása"
 
-#: core/alarm/importalarmjobinterface.cpp:33
+#: core/alarm/importalarmjobinterface.cpp:34
 #, kde-format
 msgid "Starting to import KAlarm settings..."
 msgstr "A KAlarm beállítások importálásának indítása…"
 
-#: core/alarm/importalarmjobinterface.cpp:34
+#: core/alarm/importalarmjobinterface.cpp:35
 #, kde-format
 msgid "Import KAlarm settings"
 msgstr "A KAlarm beállításainak importálása"
@@ -327,7 +327,7 @@ msgid "Archive cannot be opened in write mode."
 msgstr "Az archívum nem nyitható meg írásmódban."
 
 #: core/archivestorage.cpp:45 core/utils.cpp:134
-#: gui/dialog/showarchivestructuredialog.cpp:185
+#: gui/dialog/showarchivestructuredialog.cpp:186
 #, kde-format
 msgid "Archive cannot be opened in read mode."
 msgstr "Az archívum nem nyitható meg olvasásmódban."
@@ -349,89 +349,89 @@ msgstr "A(z) „%1” biztonsági mentése kész."
 msgid "\"%1\" file cannot be added to backup file."
 msgstr "A(z) „%1” fájl nem adható hozzá a biztonsági mentés fájlhoz."
 
-#: core/calendar/exportcalendarjobinterface.cpp:82
+#: core/calendar/exportcalendarjobinterface.cpp:83
 #, kde-format
 msgid "Start export KOrganizer settings..."
 msgstr "A KOrganizer beállítások exportálásának indítása…"
 
-#: core/calendar/exportcalendarjobinterface.cpp:83
+#: core/calendar/exportcalendarjobinterface.cpp:84
 #, kde-format
 msgid "Export KOrganizer settings"
 msgstr "A KOrganizer beállításainak exportálása"
 
-#: core/calendar/importcalendarjobinterface.cpp:37
+#: core/calendar/importcalendarjobinterface.cpp:38
 #, kde-format
 msgid "Starting to import KOrganizer settings..."
 msgstr "A KOrganizer beállítások importálásának indítása…"
 
-#: core/calendar/importcalendarjobinterface.cpp:39
+#: core/calendar/importcalendarjobinterface.cpp:40
 #, kde-format
 msgid "Import KOrganizer settings"
 msgstr "A KOrganizer beállításainak importálása"
 
-#: core/mail/exportmailjobinterface.cpp:45
+#: core/mail/exportmailjobinterface.cpp:46
 #, kde-format
 msgid "Start export KMail settings..."
 msgstr "A KMail beállítások exportálásának indítása…"
 
-#: core/mail/exportmailjobinterface.cpp:46
+#: core/mail/exportmailjobinterface.cpp:47
 #, kde-format
 msgid "Export KMail settings"
 msgstr "A KMail beállításainak exportálása"
 
-#: core/mail/exportmailjobinterface.cpp:114
+#: core/mail/exportmailjobinterface.cpp:115
 #, kde-format
 msgid "Backing up Folder Attributes..."
 msgstr "Mappaattribútumok biztonsági mentése…"
 
-#: core/mail/exportmailjobinterface.cpp:116
+#: core/mail/exportmailjobinterface.cpp:117
 #, kde-format
 msgid "Backing up Mails..."
 msgstr "Levelek biztonsági mentése…"
 
-#: core/mail/exportmailjobinterface.cpp:117
+#: core/mail/exportmailjobinterface.cpp:118
 #, kde-format
 msgid "Start export resource..."
 msgstr "Az erőforrás exportálásának indítása…"
 
-#: core/mail/exportmailjobinterface.cpp:125
+#: core/mail/exportmailjobinterface.cpp:126
 #, kde-format
 msgid "Backing up transports..."
 msgstr "Átvitelek biztonsági mentése…"
 
-#: core/mail/exportmailjobinterface.cpp:130
-#: core/mail/exportmailjobinterface.cpp:145
+#: core/mail/exportmailjobinterface.cpp:131
+#: core/mail/exportmailjobinterface.cpp:150
 #, kde-format
 msgid "Transports backup done."
 msgstr "Az átvitelek biztonsági mentése kész."
 
-#: core/mail/exportmailjobinterface.cpp:136
+#: core/mail/exportmailjobinterface.cpp:137
 #, fuzzy, kde-format
 #| msgid "Filters cannot be exported."
 msgid "Transports cannot be exported."
 msgstr "A szűrőket nem lehet exportálni."
 
-#: core/mail/exportmailjobinterface.cpp:147
+#: core/mail/exportmailjobinterface.cpp:152
 #, kde-format
 msgid "Transport file cannot be added to backup file."
 msgstr "Az átviteli fájl nem adható hozzá a biztonsági mentés fájlhoz."
 
-#: core/mail/exportmailjobinterface.cpp:555
+#: core/mail/exportmailjobinterface.cpp:580
 #, kde-format
 msgid "Backing up identity..."
 msgstr "Identitások biztonsági mentése…"
 
-#: core/mail/exportmailjobinterface.cpp:596
+#: core/mail/exportmailjobinterface.cpp:621
 #, kde-format
 msgid "vCard file \"%1\" cannot be saved."
 msgstr "A(z) „%1” vCard fájl nem menthető."
 
-#: core/mail/exportmailjobinterface.cpp:609
+#: core/mail/exportmailjobinterface.cpp:638
 #, kde-format
 msgid "Identity backup done."
 msgstr "Az identitások biztonsági mentése kész."
 
-#: core/mail/exportmailjobinterface.cpp:611
+#: core/mail/exportmailjobinterface.cpp:640
 #, kde-format
 msgid "Identity file cannot be added to backup file."
 msgstr "Az identitásfájl nem adható hozzá a biztonsági mentés fájlhoz."
@@ -457,105 +457,105 @@ msgstr "A mappaattribútumok biztonsági mentése befejeződött."
 msgid "Folder Attributes cannot be exported."
 msgstr "A mappaattribútumokat nem lehet exportálni."
 
-#: core/mail/importmailjobinterface.cpp:43
+#: core/mail/importmailjobinterface.cpp:44
 #, kde-format
 msgid "Starting to import KMail settings..."
 msgstr "A KMail beállítások importálásának indítása…"
 
-#: core/mail/importmailjobinterface.cpp:44
+#: core/mail/importmailjobinterface.cpp:45
 #, kde-format
 msgid "Import KMail settings"
 msgstr "A KMail beállításainak importálása"
 
-#: core/mail/importmailjobinterface.cpp:169
-#: core/mail/importmailjobinterface.cpp:175
+#: core/mail/importmailjobinterface.cpp:170
+#: core/mail/importmailjobinterface.cpp:176
 #, kde-format
 msgid "Restore transports..."
 msgstr "Átvitelek visszaállítása…"
 
-#: core/mail/importmailjobinterface.cpp:173
+#: core/mail/importmailjobinterface.cpp:174
 #, kde-format
 msgid "mailtransports file could not be found in the archive."
 msgstr "a levélátviteli fájl nem található az archívumban."
 
-#: core/mail/importmailjobinterface.cpp:188
+#: core/mail/importmailjobinterface.cpp:189
 #, kde-format
 msgid "Transports restored."
 msgstr "Átvitelek visszaállítva."
 
-#: core/mail/importmailjobinterface.cpp:190
+#: core/mail/importmailjobinterface.cpp:191
 #, kde-format
 msgid "Failed to restore transports file."
 msgstr "Nem sikerült visszaállítani az átvitelfájlt."
 
-#: core/mail/importmailjobinterface.cpp:436
-#: core/mail/importmailjobinterface.cpp:438
+#: core/mail/importmailjobinterface.cpp:437
+#: core/mail/importmailjobinterface.cpp:439
 #, kde-format
 msgid "Restore mails..."
 msgstr "Levelek visszaállítása…"
 
-#: core/mail/importmailjobinterface.cpp:555
+#: core/mail/importmailjobinterface.cpp:556
 #, kde-format
 msgid "Mails restored."
 msgstr "Levelek visszaállítva."
 
-#: core/mail/importmailjobinterface.cpp:562
+#: core/mail/importmailjobinterface.cpp:563
 #, kde-format
 msgid "Restore config..."
 msgstr "Beállítás visszaállítása…"
 
-#: core/mail/importmailjobinterface.cpp:565
+#: core/mail/importmailjobinterface.cpp:566
 #, kde-format
 msgid "filters file could not be found in the archive."
 msgstr "szűrőfájl nem található az archívumban."
 
-#: core/mail/importmailjobinterface.cpp:569
+#: core/mail/importmailjobinterface.cpp:570
 #, kde-format
 msgid "Restore filters..."
 msgstr "Szűrők visszaállítása…"
 
-#: core/mail/importmailjobinterface.cpp:618
+#: core/mail/importmailjobinterface.cpp:623
 #, kde-format
 msgid "Filters restored."
 msgstr "Szűrők visszaállítva."
 
-#: core/mail/importmailjobinterface.cpp:894
 #: core/mail/importmailjobinterface.cpp:899
+#: core/mail/importmailjobinterface.cpp:904
 #, kde-format
 msgid "Restoring identities..."
 msgstr "Identitások visszaállítása…"
 
-#: core/mail/importmailjobinterface.cpp:897
+#: core/mail/importmailjobinterface.cpp:902
 #, kde-format
 msgid "emailidentities file could not be found in the archive."
 msgstr "Az e-mail-azonosító fájl nem található az archívumban."
 
-#: core/mail/importmailjobinterface.cpp:958
+#: core/mail/importmailjobinterface.cpp:963
 #, kde-format
 msgid "Identities restored."
 msgstr "Identitások visszaállítva."
 
-#: core/mail/importmailjobinterface.cpp:960
+#: core/mail/importmailjobinterface.cpp:965
 #, kde-format
 msgid "Failed to restore identity file."
 msgstr "Az identitásfájl visszaállítása nem sikerült."
 
-#: core/mail/importmailjobinterface.cpp:1279
+#: core/mail/importmailjobinterface.cpp:1308
 #, kde-format
 msgid "\"%1\" migration done."
 msgstr "„%1” migrációja kész."
 
-#: core/mail/importmailjobinterfaceimpl.cpp:38
+#: core/mail/importmailjobinterfaceimpl.cpp:39
 #, kde-format
 msgid "Restoring folder attributes..."
 msgstr "Mappaattribútumok visszaállítása…"
 
-#: core/mail/importmailjobinterfaceimpl.cpp:44
+#: core/mail/importmailjobinterfaceimpl.cpp:45
 #, kde-format
 msgid "Restoring Folder Attributes done."
 msgstr "A mappaattribútumok visszaállítása befejeződött."
 
-#: core/mail/importmailjobinterfaceimpl.cpp:48
+#: core/mail/importmailjobinterfaceimpl.cpp:49
 #, kde-format
 msgid "Folder Attributes cannot be restored."
 msgstr "A mappaattribútumok nem állíthatók vissza."
@@ -590,7 +590,7 @@ msgstr "Adatok visszaállításának indítása innen: „%1”"
 msgid "Restoring data from '%1' done."
 msgstr "Adatok visszaállítása kész innen: „%1”."
 
-#: core/pimdatabackupthread.cpp:33 core/resourceconverterbase.cpp:177
+#: core/pimdatabackupthread.cpp:33 core/resourceconverterbase.cpp:178
 #, fuzzy, kde-format
 #| msgid "Impossible to open archive file."
 msgid "Impossible to open temporary file."
@@ -606,12 +606,12 @@ msgstr "Az archívumfájl importálása lehetetlen."
 msgid "Impossible to backup \"%1\"."
 msgstr "A(z) „%1” biztonsági mentése lehetetlen."
 
-#: core/resourceconverterbase.cpp:199 core/resourceconverterbase.cpp:208
+#: core/resourceconverterbase.cpp:204 core/resourceconverterbase.cpp:213
 #, kde-format
 msgid "Resource file \"%1\" cannot be added to backup file."
 msgstr "A(z) „%1” erőforrásfájl nem adható hozzá a biztonsági mentés fájlhoz."
 
-#: core/resourceconverterbase.cpp:211
+#: core/resourceconverterbase.cpp:216
 #, kde-format
 msgid "Resource config file \"%1\" doesn't exist."
 msgstr "A(z) „%1” erőforrás-konfigurációs fájl nem létezik."
@@ -671,35 +671,35 @@ msgstr "Beállítás"
 msgid "Data"
 msgstr "Adat"
 
-#: gui/dialog/backupfilestructureinfodialog.cpp:35
+#: gui/dialog/backupfilestructureinfodialog.cpp:36
 #, kde-format
 msgctxt "@title:window"
 msgid "Archive File Structure"
 msgstr "Fájlszerkezet archiválása"
 
-#: gui/dialog/backupfilestructureinfodialog.cpp:37
+#: gui/dialog/backupfilestructureinfodialog.cpp:38
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Backup Archive Structure:"
 msgstr "Archívumszerkezet biztonsági mentése:"
 
-#: gui/dialog/backupfilestructureinfodialog.cpp:63
+#: gui/dialog/backupfilestructureinfodialog.cpp:64
 #, kde-format
 msgid "backup-structure.txt file was not found."
 msgstr "A backup-structure.txt fájl nem található."
 
-#: gui/dialog/pimdataexporterconfiguredialog.cpp:35
+#: gui/dialog/pimdataexporterconfiguredialog.cpp:36
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure PimDataExporter"
 msgstr "A PimDataExporter beállítása"
 
-#: gui/dialog/pimdataexporterconfiguredialog.cpp:40
+#: gui/dialog/pimdataexporterconfiguredialog.cpp:41
 #, kde-format
 msgid "General"
 msgstr "Általános"
 
-#: gui/dialog/pimdataexporterconfiguredialog.cpp:55
+#: gui/dialog/pimdataexporterconfiguredialog.cpp:56
 #, kde-format
 msgid "User Feedback"
 msgstr "Felhasználói visszajelzés"
@@ -729,111 +729,111 @@ msgid "Select Type"
 msgstr "Válasszon típust"
 
 #: gui/dialog/selectiontypedialog.cpp:54
-#: gui/dialog/synchronizeresourcedialog.cpp:48
+#: gui/dialog/synchronizeresourcedialog.cpp:49
 #, kde-format
 msgctxt "@action:button"
 msgid "Select All"
 msgstr "Összes kijelölése"
 
 #: gui/dialog/selectiontypedialog.cpp:59
-#: gui/dialog/synchronizeresourcedialog.cpp:53
+#: gui/dialog/synchronizeresourcedialog.cpp:54
 #, kde-format
 msgctxt "@action:button"
 msgid "Unselect All"
 msgstr "Kijelölés megszüntetése"
 
-#: gui/dialog/showarchivestructuredialog.cpp:42
+#: gui/dialog/showarchivestructuredialog.cpp:43
 #, kde-format
 msgctxt "@action:button"
 msgid "Extract Selected File"
 msgstr "A kijelölt fájl kibontása"
 
-#: gui/dialog/showarchivestructuredialog.cpp:43
+#: gui/dialog/showarchivestructuredialog.cpp:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Open Selected File"
 msgstr "A kijelölt fájl megnyitása"
 
-#: gui/dialog/showarchivestructuredialog.cpp:45
+#: gui/dialog/showarchivestructuredialog.cpp:46
 #, kde-format
 msgctxt "@title:window"
 msgid "Show Archive Content on file \"%1\""
 msgstr "Archívumtartalom megjelenítése a(z) „%1” fájlon"
 
-#: gui/dialog/showarchivestructuredialog.cpp:53
+#: gui/dialog/showarchivestructuredialog.cpp:54
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search..."
 msgstr "Keresés…"
 
-#: gui/dialog/showarchivestructuredialog.cpp:56
+#: gui/dialog/showarchivestructuredialog.cpp:57
 #, kde-format
 msgid "Save As Text..."
 msgstr "Mentés szövegként…"
 
-#: gui/dialog/showarchivestructuredialog.cpp:136
+#: gui/dialog/showarchivestructuredialog.cpp:137
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Directory"
 msgstr "Mappa kijelölése"
 
-#: gui/dialog/showarchivestructuredialog.cpp:142
+#: gui/dialog/showarchivestructuredialog.cpp:143
 #, kde-format
 msgid "Do you want to overwrite %1?"
 msgstr "Szeretné felülírni ezt: %1?"
 
-#: gui/dialog/showarchivestructuredialog.cpp:143
+#: gui/dialog/showarchivestructuredialog.cpp:144
 #, kde-format
 msgctxt "@title:window"
 msgid "File Already Exist"
 msgstr "A fájl már létezik"
 
-#: gui/dialog/showarchivestructuredialog.cpp:151
+#: gui/dialog/showarchivestructuredialog.cpp:152
 #, kde-format
 msgid "Impossible to copy %1 in %2."
 msgstr "A(z) %1 másolása lehetetlen itt: %2."
 
-#: gui/dialog/showarchivestructuredialog.cpp:174
+#: gui/dialog/showarchivestructuredialog.cpp:175
 #, kde-format
 msgctxt "qfiledialog filter files text"
 msgid "Text Files"
 msgstr "Szövegfájlok"
 
-#: gui/dialog/showarchivestructuredialog.cpp:177
+#: gui/dialog/showarchivestructuredialog.cpp:178
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Log File"
 msgstr "Naplófájl exportálása"
 
-#: gui/dialog/showarchivestructuredialog.cpp:185
+#: gui/dialog/showarchivestructuredialog.cpp:186
 #, kde-format
 msgctxt "@title:window"
 msgid "Cannot open archive"
 msgstr "Nem sikerült megnyitni az archívumot"
 
-#: gui/dialog/showarchivestructuredialog.cpp:191
+#: gui/dialog/showarchivestructuredialog.cpp:192
 #, kde-format
 msgid "Info"
 msgstr "Információ"
 
-#: gui/dialog/showarchivestructuredialog.cpp:193
+#: gui/dialog/showarchivestructuredialog.cpp:194
 #, kde-format
 msgid "This is not pim archive."
 msgstr "Ez nem pim archívum."
 
-#: gui/dialog/showarchivestructuredialog.cpp:193
+#: gui/dialog/showarchivestructuredialog.cpp:194
 #, kde-format
 msgctxt "@title:window"
 msgid "Show information"
 msgstr "Információ megjelenítése"
 
-#: gui/dialog/synchronizeresourcedialog.cpp:31
+#: gui/dialog/synchronizeresourcedialog.cpp:32
 #, kde-format
 msgctxt "@title:window"
 msgid "Synchronize Resources"
 msgstr "Erőforrások szinkronizálása"
 
-#: gui/dialog/synchronizeresourcedialog.cpp:34
+#: gui/dialog/synchronizeresourcedialog.cpp:35
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""

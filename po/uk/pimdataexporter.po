@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pimdataexporter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-21 01:12+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-11-12 13:31+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -123,8 +123,8 @@ msgid "\"%1\" was restored."
 msgstr "«%1» відновлено."
 
 #: core/abstractimportexportjob.cpp:385
-#: core/addressbook/importaddressbookjobinterface.cpp:233
-#: core/mail/importmailjobinterface.cpp:424
+#: core/addressbook/importaddressbookjobinterface.cpp:238
+#: core/mail/importmailjobinterface.cpp:425
 #, kde-format
 msgid "Resources restored."
 msgstr "Ресурси відновлено."
@@ -174,85 +174,85 @@ msgstr "До файла резервної копії додано катало�
 msgid "Directory \"%1\" cannot be added to backup file."
 msgstr "Каталог «%1» не вдалося додавати до файла резервної копії."
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:29
+#: core/addressbook/exportaddressbookjobinterface.cpp:30
 #, kde-format
 msgid "Start export KAddressBook settings..."
 msgstr "Розпочинаємо експортування параметрів KAddressBook…"
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:30
+#: core/addressbook/exportaddressbookjobinterface.cpp:31
 #, kde-format
 msgid "Export KAddressBook settings"
 msgstr "Експортування параметрів KAddressBook"
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:43
-#: core/alarm/exportalarmjobinterface.cpp:84
-#: core/calendar/exportcalendarjobinterface.cpp:96
-#: core/mail/exportmailjobinterface.cpp:669
+#: core/addressbook/exportaddressbookjobinterface.cpp:44
+#: core/alarm/exportalarmjobinterface.cpp:85
+#: core/calendar/exportcalendarjobinterface.cpp:97
+#: core/mail/exportmailjobinterface.cpp:698
 #, kde-format
 msgid "Backing up resources..."
 msgstr "Створення резервної копії ресурсів…"
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:103
-#: core/alarm/exportalarmjobinterface.cpp:76
-#: core/calendar/exportcalendarjobinterface.cpp:75
-#: core/mail/exportmailjobinterface.cpp:691
+#: core/addressbook/exportaddressbookjobinterface.cpp:104
+#: core/alarm/exportalarmjobinterface.cpp:77
+#: core/calendar/exportcalendarjobinterface.cpp:76
+#: core/mail/exportmailjobinterface.cpp:720
 #, kde-format
 msgid "Resources backup done."
 msgstr "Створення резервної копії ресурсів завершено."
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:110
+#: core/addressbook/exportaddressbookjobinterface.cpp:111
 #: core/akregator/exportakregatorjobinterface.cpp:74
-#: core/alarm/exportalarmjobinterface.cpp:109
-#: core/calendar/exportcalendarjobinterface.cpp:237
-#: core/mail/exportmailjobinterface.cpp:172
+#: core/alarm/exportalarmjobinterface.cpp:110
+#: core/calendar/exportcalendarjobinterface.cpp:250
+#: core/mail/exportmailjobinterface.cpp:177
 #, kde-format
 msgid "Backing up config..."
 msgstr "Створення резервної копії налаштувань…"
 
-#: core/addressbook/exportaddressbookjobinterface.cpp:153
+#: core/addressbook/exportaddressbookjobinterface.cpp:158
 #: core/akregator/exportakregatorjobinterface.cpp:81
-#: core/alarm/exportalarmjobinterface.cpp:137
-#: core/calendar/exportcalendarjobinterface.cpp:257
-#: core/mail/exportmailjobinterface.cpp:550
+#: core/alarm/exportalarmjobinterface.cpp:142
+#: core/calendar/exportcalendarjobinterface.cpp:270
+#: core/mail/exportmailjobinterface.cpp:575
 #, kde-format
 msgid "Config backup done."
 msgstr "Створення резервної копії налаштувань завершено."
 
-#: core/addressbook/importaddressbookjobinterface.cpp:43
+#: core/addressbook/importaddressbookjobinterface.cpp:44
 #, kde-format
 msgid "Starting to import KAddressBook settings..."
 msgstr "Розпочинаємо імпортування параметрів KAddressBook…"
 
-#: core/addressbook/importaddressbookjobinterface.cpp:45
+#: core/addressbook/importaddressbookjobinterface.cpp:46
 #, kde-format
 msgid "Import KAddressBook settings"
 msgstr "Імпортування параметрів KAddressBook"
 
-#: core/addressbook/importaddressbookjobinterface.cpp:94
+#: core/addressbook/importaddressbookjobinterface.cpp:95
 #: core/akregator/importakregatorjobinterface.cpp:95
-#: core/alarm/importalarmjobinterface.cpp:83
-#: core/calendar/importcalendarjobinterface.cpp:92
+#: core/alarm/importalarmjobinterface.cpp:84
+#: core/calendar/importcalendarjobinterface.cpp:93
 #, kde-format
 msgid "Restore configs..."
 msgstr "Відновити налаштування…"
 
-#: core/addressbook/importaddressbookjobinterface.cpp:111
+#: core/addressbook/importaddressbookjobinterface.cpp:112
 #: core/akregator/importakregatorjobinterface.cpp:101
-#: core/alarm/importalarmjobinterface.cpp:99
-#: core/calendar/importcalendarjobinterface.cpp:229
-#: core/mail/importmailjobinterface.cpp:862
+#: core/alarm/importalarmjobinterface.cpp:100
+#: core/calendar/importcalendarjobinterface.cpp:230
+#: core/mail/importmailjobinterface.cpp:867
 #, kde-format
 msgid "Config restored."
 msgstr "Налаштування відновлено."
 
-#: core/addressbook/importaddressbookjobinterface.cpp:164
-#: core/addressbook/importaddressbookjobinterface.cpp:165
-#: core/alarm/importalarmjobinterface.cpp:115
-#: core/alarm/importalarmjobinterface.cpp:116
-#: core/calendar/importcalendarjobinterface.cpp:282
-#: core/calendar/importcalendarjobinterface.cpp:283
-#: core/mail/importmailjobinterface.cpp:199
+#: core/addressbook/importaddressbookjobinterface.cpp:169
+#: core/addressbook/importaddressbookjobinterface.cpp:170
+#: core/alarm/importalarmjobinterface.cpp:120
+#: core/alarm/importalarmjobinterface.cpp:121
+#: core/calendar/importcalendarjobinterface.cpp:295
+#: core/calendar/importcalendarjobinterface.cpp:296
 #: core/mail/importmailjobinterface.cpp:200
+#: core/mail/importmailjobinterface.cpp:201
 #, kde-format
 msgid "Restore resources..."
 msgstr "Відновити ресурси…"
@@ -302,22 +302,22 @@ msgstr "Відновити дані…"
 msgid "Data restored."
 msgstr "Дані відновлено."
 
-#: core/alarm/exportalarmjobinterface.cpp:28
+#: core/alarm/exportalarmjobinterface.cpp:29
 #, kde-format
 msgid "Start export KAlarm settings..."
 msgstr "Розпочинаємо експортування параметрів KAlarm…"
 
-#: core/alarm/exportalarmjobinterface.cpp:29
+#: core/alarm/exportalarmjobinterface.cpp:30
 #, kde-format
 msgid "Export KAlarm settings"
 msgstr "Експортування параметрів KAlarm"
 
-#: core/alarm/importalarmjobinterface.cpp:33
+#: core/alarm/importalarmjobinterface.cpp:34
 #, kde-format
 msgid "Starting to import KAlarm settings..."
 msgstr "Розпочинаємо імпортування параметрів KAlarm…"
 
-#: core/alarm/importalarmjobinterface.cpp:34
+#: core/alarm/importalarmjobinterface.cpp:35
 #, kde-format
 msgid "Import KAlarm settings"
 msgstr "Імпортування параметрів KAlarm"
@@ -328,7 +328,7 @@ msgid "Archive cannot be opened in write mode."
 msgstr "Не вдалося відкрити архів у режимі запису"
 
 #: core/archivestorage.cpp:45 core/utils.cpp:134
-#: gui/dialog/showarchivestructuredialog.cpp:185
+#: gui/dialog/showarchivestructuredialog.cpp:186
 #, kde-format
 msgid "Archive cannot be opened in read mode."
 msgstr "Не вдалося відкрити архів у режимі читання"
@@ -350,88 +350,88 @@ msgstr "Створено резервну копію «%1»."
 msgid "\"%1\" file cannot be added to backup file."
 msgstr "Не вдалося додати файл «%1» до файла резервної копії."
 
-#: core/calendar/exportcalendarjobinterface.cpp:82
+#: core/calendar/exportcalendarjobinterface.cpp:83
 #, kde-format
 msgid "Start export KOrganizer settings..."
 msgstr "Розпочинаємо експортування параметрів KOrganizer…"
 
-#: core/calendar/exportcalendarjobinterface.cpp:83
+#: core/calendar/exportcalendarjobinterface.cpp:84
 #, kde-format
 msgid "Export KOrganizer settings"
 msgstr "Експортування параметрів KOrganizer"
 
-#: core/calendar/importcalendarjobinterface.cpp:37
+#: core/calendar/importcalendarjobinterface.cpp:38
 #, kde-format
 msgid "Starting to import KOrganizer settings..."
 msgstr "Розпочинаємо імпортування параметрів KOrganizer…"
 
-#: core/calendar/importcalendarjobinterface.cpp:39
+#: core/calendar/importcalendarjobinterface.cpp:40
 #, kde-format
 msgid "Import KOrganizer settings"
 msgstr "Імпортування параметрів KOrganizer"
 
-#: core/mail/exportmailjobinterface.cpp:45
+#: core/mail/exportmailjobinterface.cpp:46
 #, kde-format
 msgid "Start export KMail settings..."
 msgstr "Розпочинаємо імпортування параметрів KMail…"
 
-#: core/mail/exportmailjobinterface.cpp:46
+#: core/mail/exportmailjobinterface.cpp:47
 #, kde-format
 msgid "Export KMail settings"
 msgstr "Експортування параметрів KMail"
 
-#: core/mail/exportmailjobinterface.cpp:114
+#: core/mail/exportmailjobinterface.cpp:115
 #, kde-format
 msgid "Backing up Folder Attributes..."
 msgstr "Створення резервної атрибутів тек…"
 
-#: core/mail/exportmailjobinterface.cpp:116
+#: core/mail/exportmailjobinterface.cpp:117
 #, kde-format
 msgid "Backing up Mails..."
 msgstr "Створення резервної копії пошти…"
 
-#: core/mail/exportmailjobinterface.cpp:117
+#: core/mail/exportmailjobinterface.cpp:118
 #, kde-format
 msgid "Start export resource..."
 msgstr "Розпочинаємо експортування ресурсу…"
 
-#: core/mail/exportmailjobinterface.cpp:125
+#: core/mail/exportmailjobinterface.cpp:126
 #, kde-format
 msgid "Backing up transports..."
 msgstr "Створення резервної копії даних засобів пересилання…"
 
-#: core/mail/exportmailjobinterface.cpp:130
-#: core/mail/exportmailjobinterface.cpp:145
+#: core/mail/exportmailjobinterface.cpp:131
+#: core/mail/exportmailjobinterface.cpp:150
 #, kde-format
 msgid "Transports backup done."
 msgstr "Створення резервної копії даних засобів пересилання завершено."
 
-#: core/mail/exportmailjobinterface.cpp:136
+#: core/mail/exportmailjobinterface.cpp:137
 #, kde-format
 msgid "Transports cannot be exported."
 msgstr "Не вдалося експортувати способи передавання даних."
 
-#: core/mail/exportmailjobinterface.cpp:147
+#: core/mail/exportmailjobinterface.cpp:152
 #, kde-format
 msgid "Transport file cannot be added to backup file."
 msgstr "Неможливо додати файл параметрів передавання до файла резервної копії."
 
-#: core/mail/exportmailjobinterface.cpp:555
+#: core/mail/exportmailjobinterface.cpp:580
 #, kde-format
 msgid "Backing up identity..."
 msgstr "Створення резервної копії профілю…"
 
-#: core/mail/exportmailjobinterface.cpp:596
+#: core/mail/exportmailjobinterface.cpp:621
 #, kde-format
 msgid "vCard file \"%1\" cannot be saved."
 msgstr "Файл візитівки «%1» не може бути збережено."
 
-#: core/mail/exportmailjobinterface.cpp:609
+#: core/mail/exportmailjobinterface.cpp:638
 #, kde-format
 msgid "Identity backup done."
 msgstr "Створення резервної копії профілю завершено."
 
-#: core/mail/exportmailjobinterface.cpp:611
+#: core/mail/exportmailjobinterface.cpp:640
 #, kde-format
 msgid "Identity file cannot be added to backup file."
 msgstr "Неможливо додати файл профілю до файла резервної копії."
@@ -457,105 +457,105 @@ msgstr "Створення резервної копії атрибутів те
 msgid "Folder Attributes cannot be exported."
 msgstr "Неможливо експортувати атрибути тек."
 
-#: core/mail/importmailjobinterface.cpp:43
+#: core/mail/importmailjobinterface.cpp:44
 #, kde-format
 msgid "Starting to import KMail settings..."
 msgstr "Розпочинаємо імпортування параметрів KMail…"
 
-#: core/mail/importmailjobinterface.cpp:44
+#: core/mail/importmailjobinterface.cpp:45
 #, kde-format
 msgid "Import KMail settings"
 msgstr "Імпортування параметрів KMail"
 
-#: core/mail/importmailjobinterface.cpp:169
-#: core/mail/importmailjobinterface.cpp:175
+#: core/mail/importmailjobinterface.cpp:170
+#: core/mail/importmailjobinterface.cpp:176
 #, kde-format
 msgid "Restore transports..."
 msgstr "Відновлення даних засобів пересилання…"
 
-#: core/mail/importmailjobinterface.cpp:173
+#: core/mail/importmailjobinterface.cpp:174
 #, kde-format
 msgid "mailtransports file could not be found in the archive."
 msgstr "У архіві не виявлено файла mailtransports."
 
-#: core/mail/importmailjobinterface.cpp:188
+#: core/mail/importmailjobinterface.cpp:189
 #, kde-format
 msgid "Transports restored."
 msgstr "Дані засобів пересилання відновлено."
 
-#: core/mail/importmailjobinterface.cpp:190
+#: core/mail/importmailjobinterface.cpp:191
 #, kde-format
 msgid "Failed to restore transports file."
 msgstr "Не вдалося відновити файл засобів пересилання."
 
-#: core/mail/importmailjobinterface.cpp:436
-#: core/mail/importmailjobinterface.cpp:438
+#: core/mail/importmailjobinterface.cpp:437
+#: core/mail/importmailjobinterface.cpp:439
 #, kde-format
 msgid "Restore mails..."
 msgstr "Відновити поштові повідомлення…"
 
-#: core/mail/importmailjobinterface.cpp:555
+#: core/mail/importmailjobinterface.cpp:556
 #, kde-format
 msgid "Mails restored."
 msgstr "Повідомлення відновлено."
 
-#: core/mail/importmailjobinterface.cpp:562
+#: core/mail/importmailjobinterface.cpp:563
 #, kde-format
 msgid "Restore config..."
 msgstr "Відновити налаштування…"
 
-#: core/mail/importmailjobinterface.cpp:565
+#: core/mail/importmailjobinterface.cpp:566
 #, kde-format
 msgid "filters file could not be found in the archive."
 msgstr "У архіві не виявлено файла filters."
 
-#: core/mail/importmailjobinterface.cpp:569
+#: core/mail/importmailjobinterface.cpp:570
 #, kde-format
 msgid "Restore filters..."
 msgstr "Відновити фільтри…"
 
-#: core/mail/importmailjobinterface.cpp:618
+#: core/mail/importmailjobinterface.cpp:623
 #, kde-format
 msgid "Filters restored."
 msgstr "Фільтри відновлено."
 
-#: core/mail/importmailjobinterface.cpp:894
 #: core/mail/importmailjobinterface.cpp:899
+#: core/mail/importmailjobinterface.cpp:904
 #, kde-format
 msgid "Restoring identities..."
 msgstr "Відновлення профілів…"
 
-#: core/mail/importmailjobinterface.cpp:897
+#: core/mail/importmailjobinterface.cpp:902
 #, kde-format
 msgid "emailidentities file could not be found in the archive."
 msgstr "У архіві не виявлено файла emailidentities."
 
-#: core/mail/importmailjobinterface.cpp:958
+#: core/mail/importmailjobinterface.cpp:963
 #, kde-format
 msgid "Identities restored."
 msgstr "Профілі відновлено."
 
-#: core/mail/importmailjobinterface.cpp:960
+#: core/mail/importmailjobinterface.cpp:965
 #, kde-format
 msgid "Failed to restore identity file."
 msgstr "Не вдалося відновити файл профілю."
 
-#: core/mail/importmailjobinterface.cpp:1279
+#: core/mail/importmailjobinterface.cpp:1308
 #, kde-format
 msgid "\"%1\" migration done."
 msgstr "Перенесення «%1» завершено."
 
-#: core/mail/importmailjobinterfaceimpl.cpp:38
+#: core/mail/importmailjobinterfaceimpl.cpp:39
 #, kde-format
 msgid "Restoring folder attributes..."
 msgstr "Відновлюємо атрибути тек…"
 
-#: core/mail/importmailjobinterfaceimpl.cpp:44
+#: core/mail/importmailjobinterfaceimpl.cpp:45
 #, kde-format
 msgid "Restoring Folder Attributes done."
 msgstr "Відновлення атрибутів тек завершено."
 
-#: core/mail/importmailjobinterfaceimpl.cpp:48
+#: core/mail/importmailjobinterfaceimpl.cpp:49
 #, kde-format
 msgid "Folder Attributes cannot be restored."
 msgstr "Неможливо відновити атрибути тек."
@@ -590,7 +590,7 @@ msgstr "Розпочато відновлення даних з «%1»"
 msgid "Restoring data from '%1' done."
 msgstr "Відновлення даних з «%1» завершено."
 
-#: core/pimdatabackupthread.cpp:33 core/resourceconverterbase.cpp:177
+#: core/pimdatabackupthread.cpp:33 core/resourceconverterbase.cpp:178
 #, kde-format
 msgid "Impossible to open temporary file."
 msgstr "Не вдалося відкрити тимчасовий файл."
@@ -605,12 +605,12 @@ msgstr "Не вдалося відкрити файл архіву."
 msgid "Impossible to backup \"%1\"."
 msgstr "Неможливо створити резервну копію «%1»."
 
-#: core/resourceconverterbase.cpp:199 core/resourceconverterbase.cpp:208
+#: core/resourceconverterbase.cpp:204 core/resourceconverterbase.cpp:213
 #, kde-format
 msgid "Resource file \"%1\" cannot be added to backup file."
 msgstr "Неможливо додати файл ресурсу «%1» до файла резервної копії."
 
-#: core/resourceconverterbase.cpp:211
+#: core/resourceconverterbase.cpp:216
 #, kde-format
 msgid "Resource config file \"%1\" doesn't exist."
 msgstr "Файла налаштувань ресурсу «%1» не існує."
@@ -670,35 +670,35 @@ msgstr "Налаштування"
 msgid "Data"
 msgstr "Дані"
 
-#: gui/dialog/backupfilestructureinfodialog.cpp:35
+#: gui/dialog/backupfilestructureinfodialog.cpp:36
 #, kde-format
 msgctxt "@title:window"
 msgid "Archive File Structure"
 msgstr "Структура файла архіву"
 
-#: gui/dialog/backupfilestructureinfodialog.cpp:37
+#: gui/dialog/backupfilestructureinfodialog.cpp:38
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Backup Archive Structure:"
 msgstr "Структура архіву резервної копії:"
 
-#: gui/dialog/backupfilestructureinfodialog.cpp:63
+#: gui/dialog/backupfilestructureinfodialog.cpp:64
 #, kde-format
 msgid "backup-structure.txt file was not found."
 msgstr "Файл backup-structure.txt не знайдено."
 
-#: gui/dialog/pimdataexporterconfiguredialog.cpp:35
+#: gui/dialog/pimdataexporterconfiguredialog.cpp:36
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure PimDataExporter"
 msgstr "Налаштовування експортування даних PIM"
 
-#: gui/dialog/pimdataexporterconfiguredialog.cpp:40
+#: gui/dialog/pimdataexporterconfiguredialog.cpp:41
 #, kde-format
 msgid "General"
 msgstr "Загальне"
 
-#: gui/dialog/pimdataexporterconfiguredialog.cpp:55
+#: gui/dialog/pimdataexporterconfiguredialog.cpp:56
 #, kde-format
 msgid "User Feedback"
 msgstr "Відгуки користувача"
@@ -728,111 +728,111 @@ msgid "Select Type"
 msgstr "Виберіть тип"
 
 #: gui/dialog/selectiontypedialog.cpp:54
-#: gui/dialog/synchronizeresourcedialog.cpp:48
+#: gui/dialog/synchronizeresourcedialog.cpp:49
 #, kde-format
 msgctxt "@action:button"
 msgid "Select All"
 msgstr "Позначити всі"
 
 #: gui/dialog/selectiontypedialog.cpp:59
-#: gui/dialog/synchronizeresourcedialog.cpp:53
+#: gui/dialog/synchronizeresourcedialog.cpp:54
 #, kde-format
 msgctxt "@action:button"
 msgid "Unselect All"
 msgstr "Зняти позначення з усіх"
 
-#: gui/dialog/showarchivestructuredialog.cpp:42
+#: gui/dialog/showarchivestructuredialog.cpp:43
 #, kde-format
 msgctxt "@action:button"
 msgid "Extract Selected File"
 msgstr "Видобути позначений файл"
 
-#: gui/dialog/showarchivestructuredialog.cpp:43
+#: gui/dialog/showarchivestructuredialog.cpp:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Open Selected File"
 msgstr "Відкрити позначений файл"
 
-#: gui/dialog/showarchivestructuredialog.cpp:45
+#: gui/dialog/showarchivestructuredialog.cpp:46
 #, kde-format
 msgctxt "@title:window"
 msgid "Show Archive Content on file \"%1\""
 msgstr "Показ вмісту архіву для файла «%1»"
 
-#: gui/dialog/showarchivestructuredialog.cpp:53
+#: gui/dialog/showarchivestructuredialog.cpp:54
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search..."
 msgstr "Шукати…"
 
-#: gui/dialog/showarchivestructuredialog.cpp:56
+#: gui/dialog/showarchivestructuredialog.cpp:57
 #, kde-format
 msgid "Save As Text..."
 msgstr "Зберегти як текст…"
 
-#: gui/dialog/showarchivestructuredialog.cpp:136
+#: gui/dialog/showarchivestructuredialog.cpp:137
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Directory"
 msgstr "Виберіть каталог"
 
-#: gui/dialog/showarchivestructuredialog.cpp:142
+#: gui/dialog/showarchivestructuredialog.cpp:143
 #, kde-format
 msgid "Do you want to overwrite %1?"
 msgstr "Чи бажаєте ви перезаписати «%1»?"
 
-#: gui/dialog/showarchivestructuredialog.cpp:143
+#: gui/dialog/showarchivestructuredialog.cpp:144
 #, kde-format
 msgctxt "@title:window"
 msgid "File Already Exist"
 msgstr "Файл вже існує"
 
-#: gui/dialog/showarchivestructuredialog.cpp:151
+#: gui/dialog/showarchivestructuredialog.cpp:152
 #, kde-format
 msgid "Impossible to copy %1 in %2."
 msgstr "Неможливо скопіювати %1 до %2."
 
-#: gui/dialog/showarchivestructuredialog.cpp:174
+#: gui/dialog/showarchivestructuredialog.cpp:175
 #, kde-format
 msgctxt "qfiledialog filter files text"
 msgid "Text Files"
 msgstr "Текстові файли"
 
-#: gui/dialog/showarchivestructuredialog.cpp:177
+#: gui/dialog/showarchivestructuredialog.cpp:178
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Log File"
 msgstr "Експортування до файла журналу"
 
-#: gui/dialog/showarchivestructuredialog.cpp:185
+#: gui/dialog/showarchivestructuredialog.cpp:186
 #, kde-format
 msgctxt "@title:window"
 msgid "Cannot open archive"
 msgstr "Не вдалося відкрити архів"
 
-#: gui/dialog/showarchivestructuredialog.cpp:191
+#: gui/dialog/showarchivestructuredialog.cpp:192
 #, kde-format
 msgid "Info"
 msgstr "Інформація"
 
-#: gui/dialog/showarchivestructuredialog.cpp:193
+#: gui/dialog/showarchivestructuredialog.cpp:194
 #, kde-format
 msgid "This is not pim archive."
 msgstr "Цей архів не є архівом pim."
 
-#: gui/dialog/showarchivestructuredialog.cpp:193
+#: gui/dialog/showarchivestructuredialog.cpp:194
 #, kde-format
 msgctxt "@title:window"
 msgid "Show information"
 msgstr "Показати відомості"
 
-#: gui/dialog/synchronizeresourcedialog.cpp:31
+#: gui/dialog/synchronizeresourcedialog.cpp:32
 #, kde-format
 msgctxt "@title:window"
 msgid "Synchronize Resources"
 msgstr "Синхронізація ресурсів"
 
-#: gui/dialog/synchronizeresourcedialog.cpp:34
+#: gui/dialog/synchronizeresourcedialog.cpp:35
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""
