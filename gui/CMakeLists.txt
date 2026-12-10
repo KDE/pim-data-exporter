@@ -90,7 +90,6 @@ target_link_libraries(
         KF6::Archive
         KF6::ItemViews
         KF6::KIOFileWidgets
-        KF6::Notifications
         KF6::I18n
         KF6::Crash
         KF6::StatusNotifierItem
