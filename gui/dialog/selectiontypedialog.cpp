@@ -21,7 +21,7 @@ using namespace Qt::Literals::StringLiterals;
 #include <QWindow>
 namespace
 {
-const char myConfigSelectionTypeDialogDialog[] = "SelectionTypeDialog";
+constexpr auto myConfigSelectionTypeDialogDialog = "SelectionTypeDialog"_L1;
 }
 SelectionTypeDialog::SelectionTypeDialog(bool backupData, QWidget *parent)
     : QDialog(parent)
@@ -84,7 +84,7 @@ void SelectionTypeDialog::readConfig()
 {
     create(); // ensure a window is created
     windowHandle()->resize(QSize(600, 400));
-    const KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigSelectionTypeDialogDialog));
+    const KConfigGroup group(KSharedConfig::openStateConfig(), myConfigSelectionTypeDialogDialog);
     KWindowConfig::restoreWindowSize(windowHandle(), group);
     resize(windowHandle()->size()); // workaround for QTBUG-40584
     loadDefaultTemplate();
@@ -92,7 +92,7 @@ void SelectionTypeDialog::readConfig()
 
 void SelectionTypeDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigSelectionTypeDialogDialog));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfigSelectionTypeDialogDialog);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 

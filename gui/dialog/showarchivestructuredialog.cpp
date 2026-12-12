@@ -33,7 +33,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myShowArchiveStructureDialogGroupName[] = "ShowArchiveStructureDialog";
+constexpr auto myShowArchiveStructureDialogGroupName = "ShowArchiveStructureDialog"_L1;
 }
 
 ShowArchiveStructureDialog::ShowArchiveStructureDialog(const QString &filename, QWidget *parent)
@@ -276,14 +276,14 @@ void ShowArchiveStructureDialog::readConfig()
 {
     create(); // ensure a window is created
     windowHandle()->resize(QSize(600, 400));
-    const KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myShowArchiveStructureDialogGroupName));
+    const KConfigGroup group(KSharedConfig::openStateConfig(), myShowArchiveStructureDialogGroupName);
     KWindowConfig::restoreWindowSize(windowHandle(), group);
     resize(windowHandle()->size()); // workaround for QTBUG-40584
 }
 
 void ShowArchiveStructureDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myShowArchiveStructureDialogGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myShowArchiveStructureDialogGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();

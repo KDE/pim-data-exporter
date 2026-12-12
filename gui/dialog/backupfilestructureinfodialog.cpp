@@ -27,7 +27,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myBackupFileStructureInfoDialogGroupName[] = "BackupFileStructureInfoDialog";
+constexpr auto myBackupFileStructureInfoDialogGroupName = "BackupFileStructureInfoDialog"_L1;
 }
 BackupFileStructureInfoDialog::BackupFileStructureInfoDialog(QWidget *parent)
     : QDialog(parent)
@@ -71,14 +71,14 @@ void BackupFileStructureInfoDialog::readConfig()
 {
     create(); // ensure a window is created
     windowHandle()->resize(QSize(600, 400));
-    const KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myBackupFileStructureInfoDialogGroupName));
+    const KConfigGroup group(KSharedConfig::openStateConfig(), myBackupFileStructureInfoDialogGroupName);
     KWindowConfig::restoreWindowSize(windowHandle(), group);
     resize(windowHandle()->size()); // workaround for QTBUG-40584
 }
 
 void BackupFileStructureInfoDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myBackupFileStructureInfoDialogGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myBackupFileStructureInfoDialogGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();

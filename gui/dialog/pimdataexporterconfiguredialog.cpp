@@ -26,7 +26,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myPimDataExporterConfigureDialogGroupName[] = "PimDataExporterConfigureDialog";
+constexpr auto myPimDataExporterConfigureDialogGroupName = "PimDataExporterConfigureDialog"_L1;
 }
 PimDataExporterConfigureDialog::PimDataExporterConfigureDialog(QWidget *parent)
     : KPageDialog(parent)
@@ -85,14 +85,14 @@ void PimDataExporterConfigureDialog::readConfig()
 {
     create(); // ensure a window is created
     windowHandle()->resize(QSize(600, 400));
-    const KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myPimDataExporterConfigureDialogGroupName));
+    const KConfigGroup group(KSharedConfig::openStateConfig(), myPimDataExporterConfigureDialogGroupName);
     KWindowConfig::restoreWindowSize(windowHandle(), group);
     resize(windowHandle()->size()); // workaround for QTBUG-40584
 }
 
 void PimDataExporterConfigureDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myPimDataExporterConfigureDialogGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myPimDataExporterConfigureDialogGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();

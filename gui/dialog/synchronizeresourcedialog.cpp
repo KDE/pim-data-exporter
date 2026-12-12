@@ -23,7 +23,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char mySynchronizeResourceDialogGroupName[] = "SynchronizeResourceDialog";
+constexpr auto mySynchronizeResourceDialogGroupName = "SynchronizeResourceDialog"_L1;
 }
 SynchronizeResourceDialog::SynchronizeResourceDialog(QWidget *parent)
     : QDialog(parent)
@@ -123,14 +123,14 @@ void SynchronizeResourceDialog::readConfig()
 {
     create(); // ensure a window is created
     windowHandle()->resize(QSize(600, 400));
-    const KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(mySynchronizeResourceDialogGroupName));
+    const KConfigGroup group(KSharedConfig::openStateConfig(), mySynchronizeResourceDialogGroupName);
     KWindowConfig::restoreWindowSize(windowHandle(), group);
     resize(windowHandle()->size()); // workaround for QTBUG-40584
 }
 
 void SynchronizeResourceDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(mySynchronizeResourceDialogGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), mySynchronizeResourceDialogGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();
