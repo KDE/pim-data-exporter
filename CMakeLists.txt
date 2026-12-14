@@ -1,6 +1,6 @@
 # SPDX-FileCopyrightText: 2011-2026 Laurent Montel <montel@kde.org>
 # SPDX-License-Identifier: BSD-3-Clause
-cmake_minimum_required(VERSION 3.29)
+cmake_minimum_required(VERSION 3.30)
 set(PIM_VERSION "6.9.40")
 project(pim-data-exporter VERSION ${PIM_VERSION})
 set(RELEASE_SERVICE_VERSION "27.03.40")
