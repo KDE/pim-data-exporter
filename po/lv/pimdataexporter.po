@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:08+0000\n"
-"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -1065,7 +1065,7 @@ msgstr "HTML datnes (*.html)"
 #: gui/pimdataexporterwindow.cpp:325
 #, kde-format
 msgid "Please quit all kdepim applications before backing up your data."
-msgstr "Izejiet no visām „kdepim“ programmām, pirms sākat dublēt datus."
+msgstr "Izejiet no visām „kdepim“ lietotnēm, pirms sākat dublēt datus."
 
 #: gui/pimdataexporterwindow.cpp:347
 #, kde-format
@@ -1088,7 +1088,7 @@ msgid ""
 "Before restoring data you must close all kdepim applications. Do you want to "
 "continue?"
 msgstr ""
-"Pirms datu atjaunošanas jums ir jāaizver visas „kdepim“ programmas. Vai "
+"Pirms datu atjaunošanas jums ir jāaizver visas „kdepim“ lietotnes. Vai "
 "vēlaties turpināt?"
 
 #: gui/pimdataexporterwindow.cpp:414
@@ -1155,14 +1155,10 @@ msgstr "Veidņu datnes (*.xml)"
 #~ msgstr "KNotes"
 
 #, fuzzy
-#~| msgid "Backup"
 #~ msgid "Backup infos."
 #~ msgstr "Rezerves kopija"
 
 #, fuzzy
-#~| msgid ""
-#~| "Before to backup data, close all kdepim applications. Do you want to "
-#~| "continue?"
 #~ msgid ""
 #~ "Before backing up data, it is recommended to quit all kdepim applications."
 #~ msgstr ""
@@ -1170,12 +1166,10 @@ msgstr "Veidņu datnes (*.xml)"
 #~ "vēlaties turpināt?"
 
 #, fuzzy
-#~| msgid "akonadi database file could not be found in the archive."
 #~ msgid "Akonadi database file could not be found in the archive."
 #~ msgstr "akonadi datubāzes failu arhīvā atrast neizdevās."
 
 #, fuzzy
-#~| msgid "Failed to restore Akonadi Database."
 #~ msgid "Restore Akonadi Database..."
 #~ msgstr "Neizdevās atjaunot Akonadi datubāzi."
 
@@ -1197,7 +1191,6 @@ msgstr "Veidņu datnes (*.xml)"
 #~ msgstr "Akonadi datubāze"
 
 #, fuzzy
-#~| msgid "Copyright © 2012 backupmail authors"
 #~ msgid "Copyright © 2012-2015 pimsettingexporter authors"
 #~ msgstr "Autortiesības © 2012 backupmail autori"
 
@@ -1205,7 +1198,6 @@ msgstr "Veidņu datnes (*.xml)"
 #~ msgstr "Veidot datu rezerves kopiju..."
 
 #, fuzzy
-#~| msgid "Copyright © 2012 backupmail authors"
 #~ msgid "Copyright © 2015 pimsettingexporter authors"
 #~ msgstr "Autortiesības © 2012 backupmail autori"
 
@@ -1224,7 +1216,6 @@ msgstr "Veidņu datnes (*.xml)"
 #~ msgstr "Akonadi datubāzes rezerves kopijas veidošana pabeigta."
 
 #, fuzzy
-#~| msgid "MBox \"%1\" file cannot be added to backup file."
 #~ msgid "Theme directory \"%1\" cannot be added to backup file."
 #~ msgstr "MBox \"%1\" fails rezerves kopijas failam nevar tikt pievienots."
 
@@ -1239,7 +1230,6 @@ msgstr "Veidņu datnes (*.xml)"
 #~ msgstr "E-pasta rezerves kopiju veidošana pabeigta."
 
 #, fuzzy
-#~| msgid "Copyright © 2012 backupmail authors"
 #~ msgid "Copyright © 2012-2014 pimsettingexporter authors"
 #~ msgstr "Autortiesības © 2012 backupmail autori"
 
@@ -1259,17 +1249,14 @@ msgstr "Veidņu datnes (*.xml)"
 #~ msgstr "Nepomuk datubāze"
 
 #, fuzzy
-#~| msgid "Config"
 #~ msgid "Configs"
 #~ msgstr "Konfigurācija"
 
 #, fuzzy
-#~| msgid "Transports backup done."
 #~ msgid "Transports Config"
 #~ msgstr "Transportu rezerves kopiju veidošana pabeigta."
 
 #, fuzzy
-#~| msgid "Akonadi Database"
 #~ msgid "Akonadi"
 #~ msgstr "Akonadi datubāze"
 
