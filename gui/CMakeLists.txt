@@ -2,6 +2,16 @@
 # SPDX-License-Identifier: BSD-3-Clause
 
 add_executable(pimdataexporter)
+if(APPLE)
+    set_target_properties(
+        pimdataexporter
+        PROPERTIES
+            MACOSX_BUNDLE_BUNDLE_NAME
+                "PIM Data Exporter"
+            MACOSX_BUNDLE_GUI_IDENTIFIER
+                "org.kde.pimdataexporter"
+    )
+endif()
 
 if(TARGET KF6::UserFeedbackWidgets)
     add_definitions(-DWITH_KUSERFEEDBACK)
