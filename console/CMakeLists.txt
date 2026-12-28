@@ -5,7 +5,9 @@ include_directories(
     ${AKONADI_INCLUDE_DIR}
     ${pim-data-exporter_SOURCE_DIR}/core/
 )
+include(ECMMarkNonGuiExecutable)
 add_executable(pimdataexporterconsole)
+ecm_mark_nongui_executable(pimdataexporterconsole)
 
 target_sources(
     pimdataexporterconsole
