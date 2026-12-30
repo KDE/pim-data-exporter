@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-11 00:52+0000\n"
-"PO-Revision-Date: 2026-11-12 18:19+0300\n"
+"PO-Revision-Date: 2026-12-30 00:46+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 "X-POOTLE-MTIME: 1413102216.000000\n"
 
 #, kde-format
@@ -142,7 +142,7 @@ msgstr "%1 dosyası kopyalanamadı"
 #: core/abstractimportexportjob.cpp:489
 #, kde-format
 msgid "Resource '%1' created."
-msgstr "“%1” özkaynağı oluşturuldu."
+msgstr "“%1” kaynağı oluşturuldu."
 
 #: core/abstractimportexportjob.cpp:504
 #, kde-format
@@ -152,12 +152,12 @@ msgstr "“%1” eşzamanlanamadı."
 #: core/abstractimportexportjob.cpp:509
 #, kde-format
 msgid "Resource '%1' synchronized."
-msgstr "“%1” özkaynağı eşzamanlandı."
+msgstr "“%1” kaynağı eşzamanlandı."
 
 #: core/abstractimportexportjob.cpp:515
 #, kde-format
 msgid "All resources synchronized."
-msgstr "Tüm özkaynaklar eşzamanlandı."
+msgstr "Tüm kaynaklar eşzamanlandı."
 
 #: core/abstractimportexportjob.cpp:541
 #, kde-format
@@ -190,7 +190,7 @@ msgstr "KAddressbook ayarlarını dışa aktar"
 #: core/mail/exportmailjobinterface.cpp:653
 #, kde-format
 msgid "Backing up resources..."
-msgstr "Özkaynaklar yedekleniyor…"
+msgstr "Kaynaklar yedekleniyor…"
 
 #: core/addressbook/exportaddressbookjobinterface.cpp:103
 #: core/alarm/exportalarmjobinterface.cpp:76
@@ -255,7 +255,7 @@ msgstr "Yapılandırma geri yüklendi."
 #: core/mail/importmailjobinterface.cpp:199
 #, kde-format
 msgid "Restore resources..."
-msgstr "Özkaynakları geri yükle…"
+msgstr "Kaynakları geri yükle…"
 
 #: core/akregator/exportakregatorjobinterface.cpp:26
 #, kde-format
@@ -393,7 +393,7 @@ msgstr "Postalar yedekleniyor…"
 #: core/mail/exportmailjobinterface.cpp:117
 #, kde-format
 msgid "Start export resource..."
-msgstr "Dışa aktarma özkaynağını başlat…"
+msgstr "Dışa aktarma kaynağını başlat…"
 
 #: core/mail/exportmailjobinterface.cpp:125
 #, kde-format
@@ -597,12 +597,12 @@ msgstr "“%1” yedeklemesi olanaksız."
 #: core/resourceconverterbase.cpp:197 core/resourceconverterbase.cpp:206
 #, kde-format
 msgid "Resource file \"%1\" cannot be added to backup file."
-msgstr "“%1” özkaynak dosyası yedek dosyasına eklenemiyor."
+msgstr "“%1” kaynak dosyası yedek dosyasına eklenemiyor."
 
 #: core/resourceconverterbase.cpp:209
 #, kde-format
 msgid "Resource config file \"%1\" doesn't exist."
-msgstr "“%1” özkaynak yapılandırma dosyası yok."
+msgstr "“%1” kaynak yapılandırma dosyası yok."
 
 #: core/utils.cpp:181
 #, kde-format
@@ -819,7 +819,7 @@ msgstr "Bilgi Göster"
 #, kde-format
 msgctxt "@title:window"
 msgid "Synchronize Resources"
-msgstr "Özkaynakları Eşzamanla"
+msgstr "Kaynakları Eşzamanla"
 
 #: gui/dialog/synchronizeresourcedialog.cpp:34
 #, kde-format
@@ -829,7 +829,7 @@ msgid ""
 "want to sync:"
 msgstr ""
 "Bazı kaynaklar eşzamanlı; ancak veri eşzamanlanmamış. Eşzamanlamak "
-"istediğiniz özkaynakları seçin:"
+"istediğiniz kaynakları seçin:"
 
 #: gui/importexportprogressindicatorgui.cpp:35
 #: gui/job/fullsynchronizeresourcesjob.cpp:39
@@ -871,12 +871,12 @@ msgstr "“%1” dizini hâlihazırda var. Üzerine yazmak istiyor musunuz?"
 #, kde-format
 msgctxt "@title:window"
 msgid "Synchronize resources"
-msgstr "Özkaynakları eşzamanla"
+msgstr "Kaynakları Eşzamanla"
 
 #: gui/job/fullsynchronizeresourcesjob.cpp:42
 #, kde-format
 msgid "Synchronize resources... It can take some time."
-msgstr "Özaynaklar eşzamanlanıyor… Biraz zaman alabilir."
+msgstr "Kaynaklar eşzamanlanıyor… Biraz zaman alabilir."
 
 #: gui/pimdatabackuprestoreui.cpp:27
 #, kde-format
