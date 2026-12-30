@@ -86,8 +86,7 @@ ExportAddressbookJobInterfaceImpl::createResource(const QString &resources, cons
     Q_UNUSED(name);
     Q_UNUSED(settings);
     Q_UNUSED(synchronizeTree);
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 #include "moc_exportaddressbookjobinterfaceimpl.cpp"

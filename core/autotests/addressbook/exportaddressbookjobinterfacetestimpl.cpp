@@ -73,8 +73,7 @@ QString ExportAddressbookJobInterfaceTestImpl::createResource(const QString &res
     Q_UNUSED(settings);
     Q_UNUSED(name);
     Q_UNUSED(synchronizeTree);
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 QString ExportAddressbookJobInterfaceTestImpl::resourcePath(const QString &agentIdentifier, const QString &defaultPath) const

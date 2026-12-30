@@ -21,8 +21,7 @@ QString ExportAkregatorJobInterfaceTestImpl::adaptNewResourceUrl(bool overwriteR
     Q_UNUSED(overwriteResources);
     Q_UNUSED(resourceConfig);
     Q_UNUSED(storePath);
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 QString ExportAkregatorJobInterfaceTestImpl::createResource(const QString &resources,
@@ -34,8 +33,7 @@ QString ExportAkregatorJobInterfaceTestImpl::createResource(const QString &resou
     Q_UNUSED(settings);
     Q_UNUSED(name);
     Q_UNUSED(synchronizeTree);
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 #include "moc_exportakregatorjobinterfacetestimpl.cpp"

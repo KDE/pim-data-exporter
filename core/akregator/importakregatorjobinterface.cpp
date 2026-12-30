@@ -38,9 +38,8 @@ void ImportAkregatorJobInterface::start()
 Akonadi::Collection::Id ImportAkregatorJobInterface::convertFolderPathToCollectionId(const QString &path)
 {
     Q_UNUSED(path);
-    Q_UNREACHABLE();
     // Unused here.
-    return -1;
+    Q_UNREACHABLE_RETURN(-1);
 }
 
 QString
@@ -51,8 +50,7 @@ ImportAkregatorJobInterface::createResource(const QString &resources, const QStr
     Q_UNUSED(settings);
     Q_UNUSED(synchronizeTree);
 
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 QString ImportAkregatorJobInterface::applicationName() const
@@ -65,9 +63,8 @@ QString ImportAkregatorJobInterface::adaptNewResourceUrl(bool overwriteResources
     Q_UNUSED(overwriteResources);
     Q_UNUSED(resourceConfig);
     Q_UNUSED(storePath);
-    Q_UNREACHABLE();
     // Unused
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 void ImportAkregatorJobInterface::slotNextStep()

@@ -97,8 +97,7 @@ QString ExportCalendarsJobInterfaceTestImpl::createResource(const QString &resou
     Q_UNUSED(settings);
     Q_UNUSED(name);
     Q_UNUSED(synchronizeTree);
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 #include "moc_exportcalendarsjobinterfacetestimpl.cpp"

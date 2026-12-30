@@ -124,8 +124,7 @@ ExportMailJobInterfaceTestImpl::createResource(const QString &resources, const Q
     Q_UNUSED(settings);
     Q_UNUSED(name);
     Q_UNUSED(synchronizeTree);
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 QList<uint> ExportMailJobInterfaceTestImpl::listIdentityUoid() const

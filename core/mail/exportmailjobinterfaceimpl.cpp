@@ -120,8 +120,7 @@ QString ExportMailJobInterfaceImpl::createResource(const QString &resources, con
     Q_UNUSED(settings);
     Q_UNUSED(synchronizeTree);
 
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 void ExportMailJobInterfaceImpl::exportFilters()

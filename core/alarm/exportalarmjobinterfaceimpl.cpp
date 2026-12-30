@@ -70,8 +70,7 @@ ExportAlarmJobInterfaceImpl::createResource(const QString &resources, const QStr
     Q_UNUSED(name);
     Q_UNUSED(settings);
     Q_UNUSED(synchronizeTree);
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 void ExportAlarmJobInterfaceImpl::convertCollectionIdsToRealPath(KConfigGroup &selectFolderNoteGroup, const QString &selectFolderNoteGroupStr)

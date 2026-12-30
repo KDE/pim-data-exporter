@@ -19,8 +19,7 @@ ImportAkregatorJobInterfaceTestImpl::~ImportAkregatorJobInterfaceTestImpl() = de
 Akonadi::Collection::Id ImportAkregatorJobInterfaceTestImpl::convertFolderPathToCollectionId(const QString &path)
 {
     Q_UNUSED(path);
-    Q_UNREACHABLE();
-    return -1;
+    Q_UNREACHABLE_RETURN(-1);
 }
 
 QString ImportAkregatorJobInterfaceTestImpl::adaptNewResourceUrl(bool overwriteResources, const KSharedConfig::Ptr &resourceConfig, const QString &storePath)
@@ -28,8 +27,7 @@ QString ImportAkregatorJobInterfaceTestImpl::adaptNewResourceUrl(bool overwriteR
     Q_UNUSED(overwriteResources);
     Q_UNUSED(resourceConfig);
     Q_UNUSED(storePath);
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 #include "moc_importakregatorjobinterfacetestimpl.cpp"

@@ -85,8 +85,7 @@ ExportCalendarJobInterfaceImpl::createResource(const QString &resources, const Q
     Q_UNUSED(name);
     Q_UNUSED(settings);
     Q_UNUSED(synchronizeTree);
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 #include "moc_exportcalendarjobinterfaceimpl.cpp"
