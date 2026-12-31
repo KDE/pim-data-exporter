@@ -24,3 +24,4 @@ Dependencies:
 
 Options:
   enable-lsan: True
+  enable-ubsan: true
