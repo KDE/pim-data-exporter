@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pimdataexporter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-31 01:01+0000\n"
 "PO-Revision-Date: 2026-11-12 12:39+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -200,7 +200,7 @@ msgid "Resources backup done."
 msgstr "Respaldo de recursos terminado."
 
 #: core/addressbook/exportaddressbookjobinterface.cpp:111
-#: core/akregator/exportakregatorjobinterface.cpp:74
+#: core/akregator/exportakregatorjobinterface.cpp:71
 #: core/alarm/exportalarmjobinterface.cpp:110
 #: core/calendar/exportcalendarjobinterface.cpp:250
 #: core/mail/exportmailjobinterface.cpp:177
@@ -209,7 +209,7 @@ msgid "Backing up config..."
 msgstr "Respaldando configuración…"
 
 #: core/addressbook/exportaddressbookjobinterface.cpp:158
-#: core/akregator/exportakregatorjobinterface.cpp:81
+#: core/akregator/exportakregatorjobinterface.cpp:78
 #: core/alarm/exportalarmjobinterface.cpp:142
 #: core/calendar/exportcalendarjobinterface.cpp:270
 #: core/mail/exportmailjobinterface.cpp:575
@@ -228,7 +228,7 @@ msgid "Import KAddressBook settings"
 msgstr "Importar preferencias de KAddressBook"
 
 #: core/addressbook/importaddressbookjobinterface.cpp:95
-#: core/akregator/importakregatorjobinterface.cpp:95
+#: core/akregator/importakregatorjobinterface.cpp:92
 #: core/alarm/importalarmjobinterface.cpp:84
 #: core/calendar/importcalendarjobinterface.cpp:93
 #, kde-format
@@ -236,7 +236,7 @@ msgid "Restore configs..."
 msgstr "Restaurar configuraciones…"
 
 #: core/addressbook/importaddressbookjobinterface.cpp:112
-#: core/akregator/importakregatorjobinterface.cpp:101
+#: core/akregator/importakregatorjobinterface.cpp:98
 #: core/alarm/importalarmjobinterface.cpp:100
 #: core/calendar/importcalendarjobinterface.cpp:230
 #: core/mail/importmailjobinterface.cpp:867
@@ -266,17 +266,17 @@ msgstr "Iniciar la exportación de preferencias de Akregator…"
 msgid "Export Akregator settings"
 msgstr "Exportar preferencias de Akregator"
 
-#: core/akregator/exportakregatorjobinterface.cpp:89
+#: core/akregator/exportakregatorjobinterface.cpp:86
 #, kde-format
 msgid "Backing up data..."
 msgstr "Respaldando datos…"
 
-#: core/akregator/exportakregatorjobinterface.cpp:96
+#: core/akregator/exportakregatorjobinterface.cpp:93
 #, kde-format
 msgid "\"%1\" directory cannot be added to backup file."
 msgstr "El directorio «%1» no se puede añadir al archivo de respaldo."
 
-#: core/akregator/exportakregatorjobinterface.cpp:99
+#: core/akregator/exportakregatorjobinterface.cpp:96
 #, kde-format
 msgid "Data backup done."
 msgstr "Respaldo de datos terminado."
@@ -291,12 +291,12 @@ msgstr "Iniciando la importación de preferencias de Akregator…"
 msgid "Import Akregator settings"
 msgstr "Importar preferencias de Akregator"
 
-#: core/akregator/importakregatorjobinterface.cpp:108
+#: core/akregator/importakregatorjobinterface.cpp:105
 #, kde-format
 msgid "Restore data..."
 msgstr "Restaurar datos…"
 
-#: core/akregator/importakregatorjobinterface.cpp:114
+#: core/akregator/importakregatorjobinterface.cpp:111
 #, kde-format
 msgid "Data restored."
 msgstr "Datos restaurados."
@@ -435,23 +435,23 @@ msgstr "Respaldo de identidad terminado."
 msgid "Identity file cannot be added to backup file."
 msgstr "El archivo de identidad no se puede añadir al archivo de respaldo."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:133
-#: core/mail/exportmailjobinterfaceimpl.cpp:144
+#: core/mail/exportmailjobinterfaceimpl.cpp:132
+#: core/mail/exportmailjobinterfaceimpl.cpp:143
 #, kde-format
 msgid "Filters cannot be exported."
 msgstr "No se pueden exportar los filtros."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:142
+#: core/mail/exportmailjobinterfaceimpl.cpp:141
 #, kde-format
 msgid "Filters backup done."
 msgstr "Respaldo de filtros terminado."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:166
+#: core/mail/exportmailjobinterfaceimpl.cpp:165
 #, kde-format
 msgid "Backing up Folder Attributes done."
 msgstr "Respaldo de atributos de carpetas terminado."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:170
+#: core/mail/exportmailjobinterfaceimpl.cpp:169
 #, kde-format
 msgid "Folder Attributes cannot be exported."
 msgstr "No se pueden exportar los atributos de las carpetas."

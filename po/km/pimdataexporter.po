@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: backupmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-31 01:01+0000\n"
 "PO-Revision-Date: 2012-12-31 14:00+0700\n"
 "Last-Translator: sutha <sutha@khmeros.info>\n"
 "Language-Team: Khmer <support@khmeros>\n"
@@ -211,7 +211,7 @@ msgid "Resources backup done."
 msgstr "បាន​ធ្វើ​ការ​បម្រុងទុក​ធនធាន ។"
 
 #: core/addressbook/exportaddressbookjobinterface.cpp:111
-#: core/akregator/exportakregatorjobinterface.cpp:74
+#: core/akregator/exportakregatorjobinterface.cpp:71
 #: core/alarm/exportalarmjobinterface.cpp:110
 #: core/calendar/exportcalendarjobinterface.cpp:250
 #: core/mail/exportmailjobinterface.cpp:177
@@ -220,7 +220,7 @@ msgid "Backing up config..."
 msgstr "កំពុង​បម្រុងទុក​ការ​កំណត់​រចនាសម្ព័ន្ធ..."
 
 #: core/addressbook/exportaddressbookjobinterface.cpp:158
-#: core/akregator/exportakregatorjobinterface.cpp:81
+#: core/akregator/exportakregatorjobinterface.cpp:78
 #: core/alarm/exportalarmjobinterface.cpp:142
 #: core/calendar/exportcalendarjobinterface.cpp:270
 #: core/mail/exportmailjobinterface.cpp:575
@@ -239,7 +239,7 @@ msgid "Import KAddressBook settings"
 msgstr ""
 
 #: core/addressbook/importaddressbookjobinterface.cpp:95
-#: core/akregator/importakregatorjobinterface.cpp:95
+#: core/akregator/importakregatorjobinterface.cpp:92
 #: core/alarm/importalarmjobinterface.cpp:84
 #: core/calendar/importcalendarjobinterface.cpp:93
 #, fuzzy, kde-format
@@ -248,7 +248,7 @@ msgid "Restore configs..."
 msgstr "ស្ដារ​សំបុត្រ..."
 
 #: core/addressbook/importaddressbookjobinterface.cpp:112
-#: core/akregator/importakregatorjobinterface.cpp:101
+#: core/akregator/importakregatorjobinterface.cpp:98
 #: core/alarm/importalarmjobinterface.cpp:100
 #: core/calendar/importcalendarjobinterface.cpp:230
 #: core/mail/importmailjobinterface.cpp:867
@@ -278,19 +278,19 @@ msgstr ""
 msgid "Export Akregator settings"
 msgstr ""
 
-#: core/akregator/exportakregatorjobinterface.cpp:89
+#: core/akregator/exportakregatorjobinterface.cpp:86
 #, fuzzy, kde-format
 #| msgid "Backing up Mails..."
 msgid "Backing up data..."
 msgstr "កំពុង​បម្រុង​ទុក​សំបុត្រ..."
 
-#: core/akregator/exportakregatorjobinterface.cpp:96
+#: core/akregator/exportakregatorjobinterface.cpp:93
 #, fuzzy, kde-format
 #| msgid "MBox \"%1\" file cannot be added to backup file."
 msgid "\"%1\" directory cannot be added to backup file."
 msgstr "ឯកសារ MBox \"%1\" មិនអាច​បន្ថែម​ទៅ​ឯកសារ​បម្រុ​ងទុកបាន​ទេ ។"
 
-#: core/akregator/exportakregatorjobinterface.cpp:99
+#: core/akregator/exportakregatorjobinterface.cpp:96
 #, fuzzy, kde-format
 #| msgid "Mails backup done."
 msgid "Data backup done."
@@ -306,13 +306,13 @@ msgstr ""
 msgid "Import Akregator settings"
 msgstr ""
 
-#: core/akregator/importakregatorjobinterface.cpp:108
+#: core/akregator/importakregatorjobinterface.cpp:105
 #, fuzzy, kde-format
 #| msgid "Restore Data..."
 msgid "Restore data..."
 msgstr "ស្ដារ​ទិន្នន័យ..."
 
-#: core/akregator/importakregatorjobinterface.cpp:114
+#: core/akregator/importakregatorjobinterface.cpp:111
 #, fuzzy, kde-format
 #| msgid "Mails restored."
 msgid "Data restored."
@@ -459,24 +459,24 @@ msgstr "បាន​ធ្វើ​ការ​បម្រុងទុក​អ
 msgid "Identity file cannot be added to backup file."
 msgstr "មិន​អាច​បន្ថែម​ឯកសារ​អត្តសញ្ញាណ​ទៅ​ឯកសារ​បម្រុងទុក​បាន​ទេ ។"
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:133
-#: core/mail/exportmailjobinterfaceimpl.cpp:144
+#: core/mail/exportmailjobinterfaceimpl.cpp:132
+#: core/mail/exportmailjobinterfaceimpl.cpp:143
 #, kde-format
 msgid "Filters cannot be exported."
 msgstr "តម្រង​មិន​អាច​ត្រូវ​បាន​នាំចេញ​ទេ ។"
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:142
+#: core/mail/exportmailjobinterfaceimpl.cpp:141
 #, kde-format
 msgid "Filters backup done."
 msgstr "បាន​ធ្វើ​ការ​បម្រុងទុក​តម្រង ។"
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:166
+#: core/mail/exportmailjobinterfaceimpl.cpp:165
 #, fuzzy, kde-format
 #| msgid "Backing up identity..."
 msgid "Backing up Folder Attributes done."
 msgstr "កំពុង​បម្រុងទុក​អត្តសញ្ញាណ..."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:170
+#: core/mail/exportmailjobinterfaceimpl.cpp:169
 #, fuzzy, kde-format
 #| msgid "Filters cannot be exported."
 msgid "Folder Attributes cannot be exported."

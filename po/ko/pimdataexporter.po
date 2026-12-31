@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-31 01:01+0000\n"
 "PO-Revision-Date: 2026-11-22 00:35+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -196,7 +196,7 @@ msgid "Resources backup done."
 msgstr "리소스를 백업했습니다."
 
 #: core/addressbook/exportaddressbookjobinterface.cpp:111
-#: core/akregator/exportakregatorjobinterface.cpp:74
+#: core/akregator/exportakregatorjobinterface.cpp:71
 #: core/alarm/exportalarmjobinterface.cpp:110
 #: core/calendar/exportcalendarjobinterface.cpp:250
 #: core/mail/exportmailjobinterface.cpp:177
@@ -205,7 +205,7 @@ msgid "Backing up config..."
 msgstr "설정 백업 중..."
 
 #: core/addressbook/exportaddressbookjobinterface.cpp:158
-#: core/akregator/exportakregatorjobinterface.cpp:81
+#: core/akregator/exportakregatorjobinterface.cpp:78
 #: core/alarm/exportalarmjobinterface.cpp:142
 #: core/calendar/exportcalendarjobinterface.cpp:270
 #: core/mail/exportmailjobinterface.cpp:575
@@ -224,7 +224,7 @@ msgid "Import KAddressBook settings"
 msgstr "KAddressBook 설정 가져오기"
 
 #: core/addressbook/importaddressbookjobinterface.cpp:95
-#: core/akregator/importakregatorjobinterface.cpp:95
+#: core/akregator/importakregatorjobinterface.cpp:92
 #: core/alarm/importalarmjobinterface.cpp:84
 #: core/calendar/importcalendarjobinterface.cpp:93
 #, kde-format
@@ -232,7 +232,7 @@ msgid "Restore configs..."
 msgstr "설정 복원 중..."
 
 #: core/addressbook/importaddressbookjobinterface.cpp:112
-#: core/akregator/importakregatorjobinterface.cpp:101
+#: core/akregator/importakregatorjobinterface.cpp:98
 #: core/alarm/importalarmjobinterface.cpp:100
 #: core/calendar/importcalendarjobinterface.cpp:230
 #: core/mail/importmailjobinterface.cpp:867
@@ -262,17 +262,17 @@ msgstr "Akregator 설정을 내보내는 중..."
 msgid "Export Akregator settings"
 msgstr "Akregator 설정 내보내기"
 
-#: core/akregator/exportakregatorjobinterface.cpp:89
+#: core/akregator/exportakregatorjobinterface.cpp:86
 #, kde-format
 msgid "Backing up data..."
 msgstr "데이터 백업 중..."
 
-#: core/akregator/exportakregatorjobinterface.cpp:96
+#: core/akregator/exportakregatorjobinterface.cpp:93
 #, kde-format
 msgid "\"%1\" directory cannot be added to backup file."
 msgstr "디렉터리 \"%1\"을(를) 백업 파일에 추가할 수 없습니다."
 
-#: core/akregator/exportakregatorjobinterface.cpp:99
+#: core/akregator/exportakregatorjobinterface.cpp:96
 #, kde-format
 msgid "Data backup done."
 msgstr "데이터를 백업했습니다."
@@ -287,12 +287,12 @@ msgstr "Akregator 설정 가져오기 시작 중..."
 msgid "Import Akregator settings"
 msgstr "Akregator 설정 가져오기"
 
-#: core/akregator/importakregatorjobinterface.cpp:108
+#: core/akregator/importakregatorjobinterface.cpp:105
 #, kde-format
 msgid "Restore data..."
 msgstr "데이터 복원..."
 
-#: core/akregator/importakregatorjobinterface.cpp:114
+#: core/akregator/importakregatorjobinterface.cpp:111
 #, kde-format
 msgid "Data restored."
 msgstr "데이터를 복원했습니다."
@@ -431,23 +431,23 @@ msgstr "프로필을 백업했습니다."
 msgid "Identity file cannot be added to backup file."
 msgstr "프로필을 백업 파일에 추가할 수 없습니다."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:133
-#: core/mail/exportmailjobinterfaceimpl.cpp:144
+#: core/mail/exportmailjobinterfaceimpl.cpp:132
+#: core/mail/exportmailjobinterfaceimpl.cpp:143
 #, kde-format
 msgid "Filters cannot be exported."
 msgstr "필터를 내보낼 수 없습니다."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:142
+#: core/mail/exportmailjobinterfaceimpl.cpp:141
 #, kde-format
 msgid "Filters backup done."
 msgstr "필터를 백업했습니다."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:166
+#: core/mail/exportmailjobinterfaceimpl.cpp:165
 #, kde-format
 msgid "Backing up Folder Attributes done."
 msgstr "폴더 속성을 백업했습니다."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:170
+#: core/mail/exportmailjobinterfaceimpl.cpp:169
 #, kde-format
 msgid "Folder Attributes cannot be exported."
 msgstr "폴더 속성을 내보낼 수 없습니다."

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: backupmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-31 01:01+0000\n"
 "PO-Revision-Date: 2013-01-14 23:29+0200\n"
 "Last-Translator: Stelios <sstavra@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -210,7 +210,7 @@ msgid "Resources backup done."
 msgstr "Η λήψη εφεδρικών αντιγράφων πόρων ολοκληρώθηκε."
 
 #: core/addressbook/exportaddressbookjobinterface.cpp:111
-#: core/akregator/exportakregatorjobinterface.cpp:74
+#: core/akregator/exportakregatorjobinterface.cpp:71
 #: core/alarm/exportalarmjobinterface.cpp:110
 #: core/calendar/exportcalendarjobinterface.cpp:250
 #: core/mail/exportmailjobinterface.cpp:177
@@ -219,7 +219,7 @@ msgid "Backing up config..."
 msgstr "Λήψη εφεδρικών αντιγράφων διαμόρφωσης..."
 
 #: core/addressbook/exportaddressbookjobinterface.cpp:158
-#: core/akregator/exportakregatorjobinterface.cpp:81
+#: core/akregator/exportakregatorjobinterface.cpp:78
 #: core/alarm/exportalarmjobinterface.cpp:142
 #: core/calendar/exportcalendarjobinterface.cpp:270
 #: core/mail/exportmailjobinterface.cpp:575
@@ -238,7 +238,7 @@ msgid "Import KAddressBook settings"
 msgstr ""
 
 #: core/addressbook/importaddressbookjobinterface.cpp:95
-#: core/akregator/importakregatorjobinterface.cpp:95
+#: core/akregator/importakregatorjobinterface.cpp:92
 #: core/alarm/importalarmjobinterface.cpp:84
 #: core/calendar/importcalendarjobinterface.cpp:93
 #, fuzzy, kde-format
@@ -247,7 +247,7 @@ msgid "Restore configs..."
 msgstr "Επαναφορά αλληλογραφίας..."
 
 #: core/addressbook/importaddressbookjobinterface.cpp:112
-#: core/akregator/importakregatorjobinterface.cpp:101
+#: core/akregator/importakregatorjobinterface.cpp:98
 #: core/alarm/importalarmjobinterface.cpp:100
 #: core/calendar/importcalendarjobinterface.cpp:230
 #: core/mail/importmailjobinterface.cpp:867
@@ -277,20 +277,20 @@ msgstr ""
 msgid "Export Akregator settings"
 msgstr ""
 
-#: core/akregator/exportakregatorjobinterface.cpp:89
+#: core/akregator/exportakregatorjobinterface.cpp:86
 #, fuzzy, kde-format
 #| msgid "Backing up Mails..."
 msgid "Backing up data..."
 msgstr "Λήψη εφεδρικών αντιγράφων ηλ. αλληλογραφίας..."
 
-#: core/akregator/exportakregatorjobinterface.cpp:96
+#: core/akregator/exportakregatorjobinterface.cpp:93
 #, fuzzy, kde-format
 #| msgid "MBox \"%1\" file cannot be added to backup file."
 msgid "\"%1\" directory cannot be added to backup file."
 msgstr ""
 "Αδυναμία προσθήκης του αρχείου MBox \"%1\" στο αρχείο εφεδρικού αντιγράφου."
 
-#: core/akregator/exportakregatorjobinterface.cpp:99
+#: core/akregator/exportakregatorjobinterface.cpp:96
 #, fuzzy, kde-format
 #| msgid "Mails backup done."
 msgid "Data backup done."
@@ -306,12 +306,12 @@ msgstr ""
 msgid "Import Akregator settings"
 msgstr ""
 
-#: core/akregator/importakregatorjobinterface.cpp:108
+#: core/akregator/importakregatorjobinterface.cpp:105
 #, kde-format
 msgid "Restore data..."
 msgstr "Επαναφορά δεδομένων..."
 
-#: core/akregator/importakregatorjobinterface.cpp:114
+#: core/akregator/importakregatorjobinterface.cpp:111
 #, fuzzy, kde-format
 #| msgid "Mails restored."
 msgid "Data restored."
@@ -460,24 +460,24 @@ msgid "Identity file cannot be added to backup file."
 msgstr ""
 "Αδυναμία προσθήκης του αρχείου ταυτότητας στο αρχείο εφεδρικού αντιγράφου."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:133
-#: core/mail/exportmailjobinterfaceimpl.cpp:144
+#: core/mail/exportmailjobinterfaceimpl.cpp:132
+#: core/mail/exportmailjobinterfaceimpl.cpp:143
 #, kde-format
 msgid "Filters cannot be exported."
 msgstr "Αδυναμία εξαγωγής φίλτρων."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:142
+#: core/mail/exportmailjobinterfaceimpl.cpp:141
 #, kde-format
 msgid "Filters backup done."
 msgstr "Η λήψη εφεδρικών αντιγράφων φίλτρων ολοκληρώθηκε."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:166
+#: core/mail/exportmailjobinterfaceimpl.cpp:165
 #, fuzzy, kde-format
 #| msgid "Backing up identity..."
 msgid "Backing up Folder Attributes done."
 msgstr "Λήψη εφεδρικών αντιγράφων ταυτότητας..."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:170
+#: core/mail/exportmailjobinterfaceimpl.cpp:169
 #, fuzzy, kde-format
 #| msgid "Filters cannot be exported."
 msgid "Folder Attributes cannot be exported."

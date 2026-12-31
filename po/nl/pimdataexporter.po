@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pim-data-exporter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-31 01:01+0000\n"
 "PO-Revision-Date: 2026-11-12 18:25+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -198,7 +198,7 @@ msgid "Resources backup done."
 msgstr "Reservekopie gemaakt van hulpbronnen."
 
 #: core/addressbook/exportaddressbookjobinterface.cpp:111
-#: core/akregator/exportakregatorjobinterface.cpp:74
+#: core/akregator/exportakregatorjobinterface.cpp:71
 #: core/alarm/exportalarmjobinterface.cpp:110
 #: core/calendar/exportcalendarjobinterface.cpp:250
 #: core/mail/exportmailjobinterface.cpp:177
@@ -207,7 +207,7 @@ msgid "Backing up config..."
 msgstr "Reservekopie maken van configuratie..."
 
 #: core/addressbook/exportaddressbookjobinterface.cpp:158
-#: core/akregator/exportakregatorjobinterface.cpp:81
+#: core/akregator/exportakregatorjobinterface.cpp:78
 #: core/alarm/exportalarmjobinterface.cpp:142
 #: core/calendar/exportcalendarjobinterface.cpp:270
 #: core/mail/exportmailjobinterface.cpp:575
@@ -226,7 +226,7 @@ msgid "Import KAddressBook settings"
 msgstr "Instellingen van KAddressBook importeren"
 
 #: core/addressbook/importaddressbookjobinterface.cpp:95
-#: core/akregator/importakregatorjobinterface.cpp:95
+#: core/akregator/importakregatorjobinterface.cpp:92
 #: core/alarm/importalarmjobinterface.cpp:84
 #: core/calendar/importcalendarjobinterface.cpp:93
 #, kde-format
@@ -234,7 +234,7 @@ msgid "Restore configs..."
 msgstr "Configuraties herstellen..."
 
 #: core/addressbook/importaddressbookjobinterface.cpp:112
-#: core/akregator/importakregatorjobinterface.cpp:101
+#: core/akregator/importakregatorjobinterface.cpp:98
 #: core/alarm/importalarmjobinterface.cpp:100
 #: core/calendar/importcalendarjobinterface.cpp:230
 #: core/mail/importmailjobinterface.cpp:867
@@ -264,17 +264,17 @@ msgstr "Begin met exporteren van instellingen van Akregator..."
 msgid "Export Akregator settings"
 msgstr "Instellingen van Akregator exporteren"
 
-#: core/akregator/exportakregatorjobinterface.cpp:89
+#: core/akregator/exportakregatorjobinterface.cpp:86
 #, kde-format
 msgid "Backing up data..."
 msgstr "Reservekopie van gegevens maken..."
 
-#: core/akregator/exportakregatorjobinterface.cpp:96
+#: core/akregator/exportakregatorjobinterface.cpp:93
 #, kde-format
 msgid "\"%1\" directory cannot be added to backup file."
 msgstr "Map \"%1\" kan niet worden toegevoegd aan bestand met reservekopie."
 
-#: core/akregator/exportakregatorjobinterface.cpp:99
+#: core/akregator/exportakregatorjobinterface.cpp:96
 #, kde-format
 msgid "Data backup done."
 msgstr "Reservekopie van gegevens gemaakt."
@@ -289,12 +289,12 @@ msgstr "Beginnen met importeren van instellingen van Akregator..."
 msgid "Import Akregator settings"
 msgstr "Instellingen van Akregator importeren"
 
-#: core/akregator/importakregatorjobinterface.cpp:108
+#: core/akregator/importakregatorjobinterface.cpp:105
 #, kde-format
 msgid "Restore data..."
 msgstr "Gegevens herstellen..."
 
-#: core/akregator/importakregatorjobinterface.cpp:114
+#: core/akregator/importakregatorjobinterface.cpp:111
 #, kde-format
 msgid "Data restored."
 msgstr "Gegevens teruggezet."
@@ -438,23 +438,23 @@ msgstr ""
 "Bestand met identiteiten kan niet worden toegevoegd aan bestand met "
 "reservekopie."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:133
-#: core/mail/exportmailjobinterfaceimpl.cpp:144
+#: core/mail/exportmailjobinterfaceimpl.cpp:132
+#: core/mail/exportmailjobinterfaceimpl.cpp:143
 #, kde-format
 msgid "Filters cannot be exported."
 msgstr "Filters kunnen niet geëxporteerd worden."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:142
+#: core/mail/exportmailjobinterfaceimpl.cpp:141
 #, kde-format
 msgid "Filters backup done."
 msgstr "Reservekopie van filters gemaakt."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:166
+#: core/mail/exportmailjobinterfaceimpl.cpp:165
 #, kde-format
 msgid "Backing up Folder Attributes done."
 msgstr "Reservekopie maken van attributen van een map gereed."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:170
+#: core/mail/exportmailjobinterfaceimpl.cpp:169
 #, kde-format
 msgid "Folder Attributes cannot be exported."
 msgstr "Attributen van map kunnen niet geëxporteerd worden."

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-31 01:01+0000\n"
 "PO-Revision-Date: 2026-06-18 21:43+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -200,7 +200,7 @@ msgid "Resources backup done."
 msgstr "Az erőforrások biztonsági mentése kész."
 
 #: core/addressbook/exportaddressbookjobinterface.cpp:111
-#: core/akregator/exportakregatorjobinterface.cpp:74
+#: core/akregator/exportakregatorjobinterface.cpp:71
 #: core/alarm/exportalarmjobinterface.cpp:110
 #: core/calendar/exportcalendarjobinterface.cpp:250
 #: core/mail/exportmailjobinterface.cpp:177
@@ -209,7 +209,7 @@ msgid "Backing up config..."
 msgstr "Beállítás biztonsági mentése…"
 
 #: core/addressbook/exportaddressbookjobinterface.cpp:158
-#: core/akregator/exportakregatorjobinterface.cpp:81
+#: core/akregator/exportakregatorjobinterface.cpp:78
 #: core/alarm/exportalarmjobinterface.cpp:142
 #: core/calendar/exportcalendarjobinterface.cpp:270
 #: core/mail/exportmailjobinterface.cpp:575
@@ -228,7 +228,7 @@ msgid "Import KAddressBook settings"
 msgstr "A KAddressBokk beállításainak importálása"
 
 #: core/addressbook/importaddressbookjobinterface.cpp:95
-#: core/akregator/importakregatorjobinterface.cpp:95
+#: core/akregator/importakregatorjobinterface.cpp:92
 #: core/alarm/importalarmjobinterface.cpp:84
 #: core/calendar/importcalendarjobinterface.cpp:93
 #, kde-format
@@ -236,7 +236,7 @@ msgid "Restore configs..."
 msgstr "Beállítások visszaállítása…"
 
 #: core/addressbook/importaddressbookjobinterface.cpp:112
-#: core/akregator/importakregatorjobinterface.cpp:101
+#: core/akregator/importakregatorjobinterface.cpp:98
 #: core/alarm/importalarmjobinterface.cpp:100
 #: core/calendar/importcalendarjobinterface.cpp:230
 #: core/mail/importmailjobinterface.cpp:867
@@ -266,17 +266,17 @@ msgstr "Az Akregator beállítások exportálásának indítása…"
 msgid "Export Akregator settings"
 msgstr "Az Akregator beállításainak exportálása"
 
-#: core/akregator/exportakregatorjobinterface.cpp:89
+#: core/akregator/exportakregatorjobinterface.cpp:86
 #, kde-format
 msgid "Backing up data..."
 msgstr "Adatok biztonsági mentése…"
 
-#: core/akregator/exportakregatorjobinterface.cpp:96
+#: core/akregator/exportakregatorjobinterface.cpp:93
 #, kde-format
 msgid "\"%1\" directory cannot be added to backup file."
 msgstr "A(z) „%1” könyvtár nem adható hozzá a biztonsági mentés fájlhoz."
 
-#: core/akregator/exportakregatorjobinterface.cpp:99
+#: core/akregator/exportakregatorjobinterface.cpp:96
 #, kde-format
 msgid "Data backup done."
 msgstr "Az adatok biztonsági mentése kész."
@@ -291,12 +291,12 @@ msgstr "Az Akregator beállítások importálásának indítása…"
 msgid "Import Akregator settings"
 msgstr "Az Akregator beállításainak importálása"
 
-#: core/akregator/importakregatorjobinterface.cpp:108
+#: core/akregator/importakregatorjobinterface.cpp:105
 #, kde-format
 msgid "Restore data..."
 msgstr "Adat visszaállítása…"
 
-#: core/akregator/importakregatorjobinterface.cpp:114
+#: core/akregator/importakregatorjobinterface.cpp:111
 #, kde-format
 msgid "Data restored."
 msgstr "Adatok visszaállítva."
@@ -436,23 +436,23 @@ msgstr "Az identitások biztonsági mentése kész."
 msgid "Identity file cannot be added to backup file."
 msgstr "Az identitásfájl nem adható hozzá a biztonsági mentés fájlhoz."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:133
-#: core/mail/exportmailjobinterfaceimpl.cpp:144
+#: core/mail/exportmailjobinterfaceimpl.cpp:132
+#: core/mail/exportmailjobinterfaceimpl.cpp:143
 #, kde-format
 msgid "Filters cannot be exported."
 msgstr "A szűrőket nem lehet exportálni."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:142
+#: core/mail/exportmailjobinterfaceimpl.cpp:141
 #, kde-format
 msgid "Filters backup done."
 msgstr "A szűrők biztonsági mentése kész."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:166
+#: core/mail/exportmailjobinterfaceimpl.cpp:165
 #, kde-format
 msgid "Backing up Folder Attributes done."
 msgstr "A mappaattribútumok biztonsági mentése befejeződött."
 
-#: core/mail/exportmailjobinterfaceimpl.cpp:170
+#: core/mail/exportmailjobinterfaceimpl.cpp:169
 #, kde-format
 msgid "Folder Attributes cannot be exported."
 msgstr "A mappaattribútumokat nem lehet exportálni."
