@@ -1,0 +1,216 @@
+<?xml version="1.0" ?>
+<!DOCTYPE article PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN"
+"dtd/kdedbx45.dtd" [
+  <!-- Define an entity for your application if it is not part of KDE
+       CVS -->
+  <!ENTITY i18n-pimdataexporter "<application
+>PIM Verisi Dışa Aktarıcısı</application
+>">
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE">
+  <!ENTITY imap "<acronym
+>IMAP</acronym
+>">
+]>
+
+<article id="pimdataexporter" lang="&language;">
+
+<articleinfo id="pimdataexporterinfo">
+<title
+>&i18n-pimdataexporter; El Kitabı</title>
+
+<authorgroup>
+<author
+><personname
+> <firstname
+>Laurent</firstname
+> <surname
+>Montel</surname
+> </personname
+> &Laurent.Montel.mail; </author>
+<author
+><firstname
+>Scarlett</firstname
+> <surname
+>Clark</surname
+> <affiliation
+><address
+>&Scarlett.Clark.mail; </address
+></affiliation>
+</author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2013</year>
+<holder
+>&Laurent.Montel;</holder>
+</copyright>
+
+<legalnotice
+>&FDLNotice;</legalnotice>
+
+<date
+>2016‒07‒27</date>
+<releaseinfo
+>5.3.40 (Uygulamalar 16.08)</releaseinfo>
+
+</articleinfo>
+
+
+<sect1 id="introduction">
+<title
+>Giriş</title>
+
+<para
+>&i18n-pimdataexporter;, PIM ayarlarını ve yerel postayı dışa ve içe aktarmayı sağlar. Aşağıdaki programların ayarlarını yedekleyebilir ve geri yükleyebilirsiniz: <simplelist>
+<member
+>&kmail;</member>
+<member
+>&knotes;</member>
+<member
+>&akregator;</member>
+<member
+>&kaddressbook;</member>
+<member
+>&kalarm;</member>
+<member
+>&korganizer;</member>
+</simplelist>
+</para>
+
+<sect2 id="using-kapp">
+<title
+>&i18n-pimdataexporter; Kullanımı</title>
+<para
+>Yedekleme, tüm kullanıcılar için vazgeçilmez bir uygulamadır. &i18n-pimdataexporter;, tüm ayarlarınızı ve e-postalarınızı yedeklemek veya yeni bir kuruluma taşımak için harika bir araçtır. Önceki yedekleri içe aktarmak için de &i18n-pimdataexporter; kullanılır.</para>
+<para
+>İleti görünümü penceresinden <menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>&kmail; Verisini Dışa Aktar…</guimenuitem
+></menuchoice
+> ögesini kullanabilir veya uygulama başlatıcıda &i18n-pimdataexporter; çalıştırarak &i18n-pimdataexporter; uygulamasını bağımsız olarak kullanabilirsiniz.</para>
+
+<para
+>Bir yedekleme gerçekleştirmek için <action
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Verileri Yedekle…</guimenuitem
+></menuchoice
+> ögesini seçin</action
+>; tüm kdepim uygulamalarını kapatmanız istenir. <warning
+><para
+>Tüm pencereleri kapattığınızdan emin olun; aksi takdirde veri kaybı yaşanabilir.</para
+></warning
+> Onları kapattıktan sonra sürdürmek için <guibutton
+>Evet</guibutton
+>, iptal etmek için <guibutton
+>Hayır</guibutton
+> düğmesine tıklayın.</para>
+<para
+>Bir yedek adı oluşturmanız istenir; adı <guilabel
+>Dosya</guilabel
+> metin kutusuna girin, &eg; <replaceable
+>posta-ayarlarım</replaceable
+>. Kaydedilirken kullanılan varsayılan dosya türü <filename role="extension"
+>.zip</filename
+> biçimidir. </para>
+<para
+>Sonraki ekranda neleri yedeklemek istediğinizi seçebilirsiniz; varsayılan olarak her şey seçilidir. <note
+> <para
+>&kmail; Postalar seçimi, yalnızca <quote
+>Yerel Klasörler</quote
+> içindeki postaları yedekler; &imap; ayarlarını yedekler ve geri yüklemede iletileri indirir. Bir &imap; sunucusunda yedeklemek istediğiniz e-postalar varsa bunları yerel bir klasöre arşivlemek için <ulink url="help:/akonadi_folderarchive_agent"
+>Klasör Arşivleme Aracısı</ulink
+>’nı kullanmalısınız.</para>
+</note
+></para>
+<screenshot>
+<screeninfo
+>Seçim İletişim Kutusu</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="selection-dialog.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Seçim İletişim Kutusu</phrase>
+    </textobject>
+    <caption>
+      <para
+>Seçim İletişim Kutusu</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>Son ekranda yedekleme sürecinin günlüğü gösterilir. Günlüğü inceleyip yedeklemenizin başarılı olduğunu doğruladıktan sonra pencereyi kapatabilirsiniz.</para>
+<para
+>Yedeğinizi geri yüklemek için &i18n-pimdataexporter; içinde <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Veriyi geri yükle…</guimenuitem
+></menuchoice
+> ögesini seçin.</para>
+<para
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Arşiv Bilgisini Göster</guimenuitem
+></menuchoice
+> ögesini kullanarak bir yedek arşivi seçebilir ve içeriğini görüntüleyebilirsiniz.</para>
+</sect2>
+</sect1>
+
+<sect1 id="credits">
+
+<title
+>Emeği Geçenler ve Lisans</title>
+<para
+>&i18n-pimdataexporter;</para>
+<para
+>Program telif hakkı 2019 &Laurent.Montel; &Laurent.Montel.mail; </para>
+<para
+>Belgelendirme telif hakkı &copy; 2019 &Laurent.Montel; &Laurent.Montel.mail; &Scarlett.Clark; &Scarlett.Clark.mail; </para>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; &underGPL; </sect1>
+
+&documentation.index;
+</article>
+
+<!--
+Local Variables:
+mode: xml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+
+vim:tabstop=2:shiftwidth=2:expandtab
+kate: space-indent on; indent-width 2; tab-width 2; indent-mode none;
+-->
