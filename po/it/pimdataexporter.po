@@ -540,7 +540,7 @@ msgstr "Impossibile ripristinare il file dell'identità."
 #: core/mail/importmailjobinterface.cpp:1308
 #, kde-format
 msgid "\"%1\" migration done."
-msgstr "Migrazione di di «%1» completata."
+msgstr "Migrazione di «%1» completata."
 
 #: core/mail/importmailjobinterfaceimpl.cpp:39
 #, kde-format
